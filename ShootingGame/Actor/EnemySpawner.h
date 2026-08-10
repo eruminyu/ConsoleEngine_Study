@@ -15,7 +15,7 @@ private:
 	virtual void Tick(float deltaTime) override;
 
 	// 적 생성 함수
-	void SpqwnEnemy();
+	void SpawnEnemy();
 
 private:
 	// 타이머

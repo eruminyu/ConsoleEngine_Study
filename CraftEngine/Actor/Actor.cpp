@@ -36,6 +36,11 @@ namespace Craft
 		Renderer::Get().Submit(image, position, color, sortingOrder);
 	}
 
+	void Actor::OnCollision(const std::shared_ptr<Actor>& other)
+	{
+		// 없어도 오버라이드 해서 사용할듯
+	}
+
 	void Actor::Destroy()
 	{
 		// 삭제 예약 설정.

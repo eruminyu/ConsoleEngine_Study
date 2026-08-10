@@ -40,10 +40,10 @@ void EnemySpawner::Tick(float deltaTime)
 	timer.Reset();
 
 	// 적 생성
-	SpqwnEnemy();
+	SpawnEnemy();
 }
 
-void EnemySpawner::SpqwnEnemy()
+void EnemySpawner::SpawnEnemy()
 {
 	// 적 생성 처리
 
