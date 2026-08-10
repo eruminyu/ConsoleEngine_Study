@@ -1,4 +1,7 @@
+﻿#include <Render/Renderer.h>
+#include <Actor/Actor.h>
 #include "DrillerLevel.h"
+#include "../../Includes/Actor/Actor.h"
 
 void DrillerLevel::OnInitialized()
 {
@@ -11,6 +14,10 @@ void DrillerLevel::OnInitialized()
 void DrillerLevel::Draw()
 {
 	super::Draw();
+	
+	
+	
+	
 
 	// TODO(Phase 1):
 	// Renderer에 문자열을 제출해서 FIELD AREA와 UI AREA의
