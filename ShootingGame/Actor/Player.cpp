@@ -1,6 +1,8 @@
 ﻿#include "Player.h"
 #include <Engine/Engine.h> // 화면의 크기를 받아오기 위해서
 #include <Input/Input.h>
+#include <Level/Level.h>
+#include <Actor/PlayerBullet.h>
 
 using namespace Craft;
 
@@ -41,6 +43,12 @@ void Player::Tick(float deltaTime)
 	// 이동 함수 호출
 	Move(direction, deltaTime);
 
+	// 탄약 발사 처리
+	if (Input::Get().GetKeyDown(VK_SPACE))
+	{
+		Fire();
+	}
+
 }
 
 void Player::Move(float direction, float deltaTime)
@@ -67,5 +75,20 @@ void Player::Move(float direction, float deltaTime)
 	// floae 값은 int로 형변환 시 소숫점 값을 버림처리하니 주의
 	newPosition.x = static_cast<int>(xPosition);
 	SetPosition(newPosition);
+
+}
+
+void Player::Fire()
+{
+	// 탄약 생성 위치
+	// 플레이어의 가운데 위치
+	Vector2 bulletPosition(GetPosition().x + (width / 2), GetPosition().y);
+
+	// 탄약 생성
+	std::shared_ptr<Level> owner = GetOwner();
+	if (owner)
+	{
+		owner->SpawnActor<PlayerBullet>(bulletPosition);
+	}
 
 }
