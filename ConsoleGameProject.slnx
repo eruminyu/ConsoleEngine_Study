@@ -11,4 +11,7 @@
   <Project Path="Mr.Driller/Mr.Driller.vcxproj" Id="4567a1c9-265c-46b3-a478-799ae3d73f7a">
     <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
   </Project>
+  <Project Path="ShootingGame/ShootingGame.vcxproj" Id="b2f9969c-9d54-44e2-b5e7-15d4d4bbce4f">
+    <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
+  </Project>
 </Solution>

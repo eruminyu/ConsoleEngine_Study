@@ -69,6 +69,7 @@
     </Manifest>
     <PreBuildEvent>
       <Command>xcopy *.h ..\Includes\ /e /y /i
+
 xcopy ..\Config\* $(OutDir)..\Config\ /e /y /i</Command>
     </PreBuildEvent>
     <PostBuildEvent>
@@ -95,6 +96,7 @@ xcopy ..\Config\* $(OutDir)..\Config\ /e /y /i</Command>
     </Manifest>
     <PreBuildEvent>
       <Command>xcopy *.h ..\Includes\ /e /y /i
+
 xcopy ..\Config\* $(OutDir)..\Config\ /e /y /i</Command>
     </PreBuildEvent>
     <PostBuildEvent>

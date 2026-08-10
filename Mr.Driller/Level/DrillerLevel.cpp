@@ -1,11 +1,10 @@
 ﻿#include <Render/Renderer.h>
-#include <Actor/Actor.h>
 #include "DrillerLevel.h"
-#include "../../Includes/Actor/Actor.h"
+#include "../../Includes/Render/Renderer.h"
 
 void DrillerLevel::OnInitialized()
 {
-	super::OnInitialized();
+	Level::OnInitialized();
 
 	// TODO(Phase 1):
 	// 다음 단계에서 화면 영역을 그릴 Actor를 SpawnActor로 생성해 보세요.
@@ -13,10 +12,7 @@ void DrillerLevel::OnInitialized()
 
 void DrillerLevel::Draw()
 {
-	super::Draw();
-	
-	
-	
+	Level::Draw();
 	
 
 	// TODO(Phase 1):
