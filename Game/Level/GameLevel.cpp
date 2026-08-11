@@ -168,7 +168,7 @@ void GameLevel::Draw()
 void GameLevel::LoadMap(const std::string& filename)
 {
 	// 최종 경로 조립.
-	std::string path = std::string("../Assets/") + filename;
+	std::string path = std::string("Assets/") + filename;
 
 	// 파일 열기 (C-Style).
 	FILE* file = nullptr;

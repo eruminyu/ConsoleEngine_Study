@@ -8,7 +8,7 @@
   <Project Path="Game/Game.vcxproj" Id="174e1bca-4655-445a-8026-0169c013d301">
     <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
   </Project>
-  <Project Path="Mr.Driller/Mr.Driller.vcxproj" Id="4567a1c9-265c-46b3-a478-799ae3d73f7a">
+  <Project Path="MrDrillerGame/MrDrillerGame.vcxproj" Id="0d78ee08-5f4c-4ad8-a802-06ff43f498f1">
     <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
   </Project>
   <Project Path="ShootingGame/ShootingGame.vcxproj" Id="b2f9969c-9d54-44e2-b5e7-15d4d4bbce4f">
