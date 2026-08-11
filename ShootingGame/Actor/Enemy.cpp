@@ -3,6 +3,8 @@
 #include <Engine/Engine.h>
 #include <Level/Level.h>
 #include <Actor/EnemyBullet.h>
+#include <Actor/PlayerBullet.h>
+#include <Actor/DestroyEffect.h>
 
 using namespace Craft;
 
@@ -84,4 +86,26 @@ void Enemy::Tick(float deltaTime)
 		);
 	}
 
+}
+
+void Enemy::OnCollision(const std::shared_ptr<Actor>& other)
+{
+	super::OnCollision(other);
+	// other가 플레이어 탄약인지 확인하고 맞으면 삭제
+	// 커스텀 타입 활용
+	if (other->IsTypeOf<PlayerBullet>())
+	{
+		// 플레이어 탄약 제거
+		other->Destroy();
+
+		// 적 액터 제거
+		Destroy();
+
+		// 적 파괴 이펙트 생성
+		if (GetOwner())
+		{
+			GetOwner()->SpawnActor<DestroyEffect>(GetPosition());
+		}
+
+	}
 }

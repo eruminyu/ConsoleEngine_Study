@@ -31,6 +31,10 @@ namespace Craft
 		virtual void Tick(float deltaTime);
 		virtual void Draw();
 
+		// 충돌 이벤트 함수
+		virtual void OnCollision(const std::shared_ptr<Actor>& other);
+
+
 		// 액터 제거 함수.
 		void Destroy();
 
@@ -47,6 +51,26 @@ namespace Craft
 
 		inline Vector2 GetPosition() const { return position; }
 		void SetPosition(const Vector2& newPosition);
+
+		// 이전 위치 반환 함수
+		inline Vector2 GetPreviousPosition() const {
+			return previousPosition
+				;}
+		// 프레임 종료 후 이전 프레임 위치 저장 함수
+		inline void SavePreviousState() { previousPosition = position; }
+
+		// 너비 반환 함수
+		inline int GetWidth() const { return width; }
+
+		// 액터의 이미지 설정 함수
+		inline void ChangeImage(const std::string& newImage)
+		{
+			// 이미지 길이 설정
+			width = static_cast<int>(newImage.length());
+
+			// 새로운 글자 값 설정
+			image = newImage;
+		}
 
 	protected:
 		// BeginPlay 이벤트 처리 여부 플래그.
@@ -77,5 +101,8 @@ namespace Craft
 
 		// 위치.
 		Vector2 position;
+
+		// 이전 프레임 위치
+		Vector2 previousPosition;
 	};
 }
