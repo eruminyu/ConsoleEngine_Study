@@ -95,13 +95,21 @@
     <ClCompile Include="Actor\Block.cpp" />
     <ClCompile Include="Actor\Player.cpp" />
     <ClCompile Include="Level\DrillerLevel.cpp" />
+    <ClCompile Include="Level\PauseLevel.cpp" />
+    <ClCompile Include="Game\DrillerGame.cpp" />
+    <ClCompile Include="Level\StartLevel.cpp" />
     <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Utils\Timer.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Actor\Block.h" />
     <ClInclude Include="Actor\Player.h" />
     <ClInclude Include="Game\GameSetting.h" />
     <ClInclude Include="Level\DrillerLevel.h" />
+    <ClInclude Include="Level\PauseLevel.h" />
+    <ClInclude Include="Game\DrillerGame.h" />
+    <ClInclude Include="Level\StartLevel.h" />
+    <ClInclude Include="Utils\Timer.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

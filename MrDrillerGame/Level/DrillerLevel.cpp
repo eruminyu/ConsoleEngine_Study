@@ -15,18 +15,19 @@ void DrillerLevel::OnInitialized()
 
 	Level::OnInitialized();
 	SpawnActor<Player>();
-	SpawnActor<Block>(Vector2(20, 10));
+	SpawnActor<Block>(Vector2(25, 10));
 
 
 }
+
+
+
 
 
 void DrillerLevel::Draw()
 {
 	Level::Draw();
 
-	// 컴파일때 고정값 화면 사이즈랑 구분선 위치
-	
 
 
 	// 가로선 문자열 정의
@@ -58,5 +59,29 @@ void DrillerLevel::Draw()
 	
 
 }
+
+bool DrillerLevel::HasBlockAt(const Craft::Vector2& position) const
+{
+	for (const auto& actor : actorList)
+	{
+		if (!actor->IsTypeOf<Block>())
+		{
+			continue;
+		}
+
+		if (actor->GetPosition() == position)
+		{
+			return true;
+		}
+
+	}
+	return false;
+}
+
+void DrillerLevel::IsBlockAs()
+{
+}
+
+
 
 

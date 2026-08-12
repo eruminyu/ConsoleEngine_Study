@@ -1,6 +1,7 @@
 ﻿#pragma once
 
 #include <Actor/Actor.h>
+#include <Utils/Timer.h>
 
 class Player : public Craft::Actor
 {
@@ -10,8 +11,15 @@ class Player : public Craft::Actor
 public:
 	Player();
 
+
+
 private:
 	virtual void Tick(float deltaTime) override;
-	//virtual void OnCollision(const std::shared_ptr<Actor>& other) override;
+	Timer fallTimer{ 0.2f };
+
+
+
+
+
 };
 
