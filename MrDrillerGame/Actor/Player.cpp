@@ -2,6 +2,7 @@
 #include <Input/Input.h>
 #include <Game/GameSetting.h>
 #include <Level/DrillerLevel.h>
+#include "../Actor/Block.h"
 
 
 using namespace Craft;
@@ -17,6 +18,8 @@ Player::Player()
 	
 }
 
+
+
 void Player::Tick(float deltaTime)
 {
     super::Tick(deltaTime);
@@ -24,10 +27,12 @@ void Player::Tick(float deltaTime)
 
 	fallTimer.Tick(deltaTime);
 
+
 	if (fallTimer.IsTimeOut())
 	{
 		Vector2 fallPosition = GetPosition();
 		fallPosition.y += 1;
+		
 
 		bool canFall = fallPosition.y < playAreaDownBorder &&
 			!level->HasBlockAt(fallPosition);
@@ -44,24 +49,63 @@ void Player::Tick(float deltaTime)
 
 	Vector2 newPosition = GetPosition();
 
+	if (Input::Get().GetKeyDown('Z'))
+	{
+		Vector2 destroyPosition = GetPosition();
+		destroyPosition.x += playerLook.x;
+		destroyPosition.y += playerLook.y;
+
+		std::vector<std::shared_ptr<Block>> connectedBlocks =
+			level->FindConnectedBlocks(destroyPosition);
+
+		for (const std::shared_ptr<Block>& block : connectedBlocks)
+		{
+			block->Destroy();
+		}
+	}
+
 	if (Input::Get().GetKeyDown(VK_RIGHT))
 	{
 		newPosition.x += 1;
+		playerLook = Vector2(1, 0);
 
 		if (level->HasBlockAt(newPosition))
 		{
-			return;
+			Vector2 blockUp = newPosition;
+			blockUp.y -= 1;
+
+			bool canBlockUp = !level->HasBlockAt(blockUp);
+			if (!canBlockUp)
+			{
+				return;
+			}
+			newPosition = blockUp;
+
 		}
 	}
 
 	if (Input::Get().GetKeyDown(VK_LEFT))
 	{
 		newPosition.x -= 1;
-
+		playerLook = Vector2(-1, 0);
 		if (level->HasBlockAt(newPosition))
 		{
-			return;
+			Vector2 blockUp = newPosition;
+			blockUp.y -= 1;
+
+			bool canBlockUp = !level->HasBlockAt(blockUp);
+			if (!canBlockUp)
+			{
+				return;
+			}
+			newPosition = blockUp;
+
 		}
+	}
+
+	if (Input::Get().GetKeyDown(VK_DOWN))
+	{
+		playerLook = Vector2(0, 1);
 	}
 	//if (Input::Get().GetKeyDown(VK_UP))
 	//{

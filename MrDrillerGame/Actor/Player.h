@@ -17,7 +17,7 @@ private:
 	virtual void Tick(float deltaTime) override;
 	Timer fallTimer{ 0.2f };
 
-
+	Craft::Vector2 playerLook{ 1, 0 };
 
 
 

@@ -18,6 +18,7 @@ DrillerGame::DrillerGame()
 
 }
 
+
 void DrillerGame::StartGame()
 {
 	ChangeState(GameState::GamePlay);

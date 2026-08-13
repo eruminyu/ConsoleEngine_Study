@@ -34,6 +34,7 @@ public:
 	// 게임 시작에서 프로그램 종료
 	void ExitGame();
 
+
 	void ChangeState(GameState newState);
 
 	GameState GetState() const
