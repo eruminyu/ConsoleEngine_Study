@@ -21,18 +21,31 @@ DrillerGame::DrillerGame()
 
 void DrillerGame::StartGame()
 {
+	RestartGame();
+}
+
+void DrillerGame::RestartGame()
+{
+	levelList[static_cast<size_t>(GameState::GamePlay)] =
+		std::make_shared<DrillerLevel>();
 	ChangeState(GameState::GamePlay);
 }
 
 void DrillerGame::PauseGame()
 {
-	ChangeState(GameState::Pause);
+	if (state == GameState::GamePlay)
+	{
+		ChangeState(GameState::Pause);
+	}
 }
 
-//void DrillerGame::ResumeGame()
-//{
-//	ChangeState(GameState::GamePlay);
-//}
+void DrillerGame::ResumeGame()
+{
+	if (state == GameState::Pause)
+	{
+		ChangeState(GameState::GamePlay);
+	}
+}
 
 void DrillerGame::QuitStartGame()
 {

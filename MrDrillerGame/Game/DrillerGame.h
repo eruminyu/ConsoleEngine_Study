@@ -25,10 +25,11 @@ public:
 
 	// 게임 시작
 	void StartGame();
+	void RestartGame();
 	// 일시 정지
 	void PauseGame();
 	// 일시정지에서 게임으로
-	//void ResumeGame();
+	void ResumeGame();
 	// 일시정지에서 게임 시작으로
 	void QuitStartGame();
 	// 게임 시작에서 프로그램 종료

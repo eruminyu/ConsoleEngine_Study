@@ -1,12 +1,10 @@
 ﻿#include <Engine/Engine.h>
 #include <Level/Level.h>
-#include <Level/DrillerLevel.h>
+#include <Game/DrillerGame.h>
 
 int main()
 {
-	Craft::Engine engine;
-	//engine.AddNewLevel<StartLevel>();
-	engine.AddNewLevel<DrillerLevel>();
-	engine.Run();
+	DrillerGame game;
+	game.Run();
 
 }

@@ -94,6 +94,7 @@
   <ItemGroup>
     <ClCompile Include="Actor\Block.cpp" />
     <ClCompile Include="Actor\Player.cpp" />
+    <ClCompile Include="Actor\UIActor.cpp" />
     <ClCompile Include="Level\DrillerLevel.cpp" />
     <ClCompile Include="Level\PauseLevel.cpp" />
     <ClCompile Include="Game\DrillerGame.cpp" />
@@ -104,6 +105,7 @@
   <ItemGroup>
     <ClInclude Include="Actor\Block.h" />
     <ClInclude Include="Actor\Player.h" />
+    <ClInclude Include="Actor\UIActor.h" />
     <ClInclude Include="Game\GameSetting.h" />
     <ClInclude Include="Level\DrillerLevel.h" />
     <ClInclude Include="Level\PauseLevel.h" />

@@ -3,19 +3,63 @@
 #include <Game/GameSetting.h>
 #include <Level/DrillerLevel.h>
 #include "../Actor/Block.h"
+#include <Render/Renderer.h>
 
 
 using namespace Craft;
 
 
 Player::Player()
-    : Actor("@", Vector2::Zero, Color::Purple)
+    : Actor("@@@", Vector2::Zero, Color::Purple)
 {
-	int x = 25;
-	int y = 7;
+	int x = gridWidth / 2;
+	int y = 2;
 
     SetPosition(Vector2(x, y));
 	
+}
+
+void Player::Draw()
+{
+	std::shared_ptr<DrillerLevel> level = Cast<DrillerLevel>(GetOwner());
+	if (!level || !level->IsWorldPositionVisible(GetPosition()))
+	{
+		return;
+	}
+
+	const Vector2 screenPosition = level->WorldToScreen(GetPosition());
+	std::string sprite[cellHeight] =
+	{
+		" O ",
+		"/|\\",
+		"/ \\"
+	};
+
+	if (playerLook.x < 0)
+	{
+		sprite[1] = "<| ";
+	}
+	else if (playerLook.x > 0)
+	{
+		sprite[1] = " |>";
+	}
+	else if (playerLook.y > 0)
+	{
+		sprite[2] = " V ";
+	}
+	else if (playerLook.y < 0)
+	{
+		sprite[0] = " ^ ";
+	}
+
+	for (int row = 0; row < cellHeight; ++row)
+	{
+		Renderer::Get().Submit(
+			sprite[row],
+			Vector2(screenPosition.x, screenPosition.y + row),
+			Color::Purple,
+			20);
+	}
 }
 
 
@@ -24,6 +68,10 @@ void Player::Tick(float deltaTime)
 {
     super::Tick(deltaTime);
 	std::shared_ptr<DrillerLevel> level = Cast<DrillerLevel>(GetOwner());
+	if (!level || !level->IsPlaying() || level->IsAutoMode())
+	{
+		return;
+	}
 
 	fallTimer.Tick(deltaTime);
 
@@ -34,7 +82,7 @@ void Player::Tick(float deltaTime)
 		fallPosition.y += 1;
 		
 
-		bool canFall = fallPosition.y < playAreaDownBorder &&
+		bool canFall = fallPosition.y < worldHeight &&
 			!level->HasBlockAt(fallPosition);
 
 		if (canFall)
@@ -54,9 +102,26 @@ void Player::Tick(float deltaTime)
 		Vector2 destroyPosition = GetPosition();
 		destroyPosition.x += playerLook.x;
 		destroyPosition.y += playerLook.y;
+		std::shared_ptr<Block> targetBlock = level->GetBlockAt(destroyPosition);
 
 		std::vector<std::shared_ptr<Block>> connectedBlocks =
 			level->FindConnectedBlocks(destroyPosition);
+		if (!connectedBlocks.empty())
+		{
+			if (targetBlock->GetColor() == Block::SetColor::Dust)
+			{
+				level->ConsumeOxygen(20.0f);
+			}
+			else if (targetBlock->GetColor() == Block::SetColor::Oxygen)
+			{
+				level->RestoreOxygen();
+			}
+			else
+			{
+				level->ConsumeOxygen(3.0f);
+			}
+			level->AddScore(static_cast<int>(connectedBlocks.size()) * 10);
+		}
 
 		for (const std::shared_ptr<Block>& block : connectedBlocks)
 		{
@@ -138,6 +203,10 @@ void Player::Tick(float deltaTime)
 	{
 		playerLook = Vector2(0, 1);
 	}
+	if (Input::Get().GetKeyDown(VK_UP))
+	{
+		playerLook = Vector2(0, -1);
+	}
 	//if (Input::Get().GetKeyDown(VK_UP))
 	//{
 	//	newPosition.y -= 1;
@@ -159,10 +228,10 @@ void Player::Tick(float deltaTime)
 
 	// 경계를 벗어났는지 체크
 	bool isInside =
-		newPosition.x > playAreaLeftBorder &&
-		newPosition.x < playAreaRightBorder &&
-		newPosition.y > playAreaUpBorder &&
-		newPosition.y < playAreaDownBorder;
+		newPosition.x >= 0 &&
+		newPosition.x < gridWidth &&
+		newPosition.y >= 0 &&
+		newPosition.y < worldHeight;
 
 	if (isInside)
 	{

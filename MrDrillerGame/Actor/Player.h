@@ -10,6 +10,9 @@ class Player : public Craft::Actor
 
 public:
 	Player();
+	virtual void Draw() override;
+	const Craft::Vector2& GetLookDirection() const { return playerLook; }
+	void SetLookDirection(const Craft::Vector2& direction) { playerLook = direction; }
 
 
 

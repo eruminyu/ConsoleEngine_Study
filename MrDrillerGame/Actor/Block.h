@@ -1,6 +1,5 @@
 ﻿#pragma once
 #include <Actor/Actor.h>
-#include <Utils/Timer.h>
 
 
 
@@ -17,10 +16,21 @@ public:
 		Blue, 
 		Green, 
 		Yellow, 
+		Dust,
+		Oxygen,
 		Count
 	};
 
+	bool IsColorBlock() const
+	{
+		return color == SetColor::Red
+			|| color == SetColor::Blue
+			|| color == SetColor::Green
+			|| color == SetColor::Yellow;
+	}
+
 	Block(const Craft::Vector2& position, SetColor color);
+	virtual void Draw() override;
 
 public:
 	SetColor GetColor() const
@@ -36,8 +46,6 @@ private:
 	static Craft::Color ChangeColor(SetColor color);
 
 	
-	Timer fallTimer { 0.2f };
-
 	SetColor color;
 
 
