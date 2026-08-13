@@ -66,40 +66,71 @@ void Player::Tick(float deltaTime)
 
 	if (Input::Get().GetKeyDown(VK_RIGHT))
 	{
-		newPosition.x += 1;
-		playerLook = Vector2(1, 0);
+		Vector2 inputDirection(1, 0);
 
-		if (level->HasBlockAt(newPosition))
+		Vector2 movePosition = GetPosition();
+		movePosition.x += 1;
+
+		bool hasBlockInFront =
+			level->HasBlockAt(movePosition);
+
+		if (!hasBlockInFront)
 		{
-			Vector2 blockUp = newPosition;
+			playerLook = inputDirection;
+			newPosition = movePosition;
+		}
+		else if (playerLook != inputDirection)
+		{
+			playerLook = inputDirection;
+		}
+		else
+		{
+			Vector2 blockUp = movePosition;
 			blockUp.y -= 1;
 
-			bool canBlockUp = !level->HasBlockAt(blockUp);
-			if (!canBlockUp)
-			{
-				return;
-			}
-			newPosition = blockUp;
+			bool canBlockUp =
+				blockUp.y > playAreaUpBorder &&
+				!level->HasBlockAt(blockUp);
 
+			if (canBlockUp)
+			{
+				newPosition = blockUp;
+			}
 		}
 	}
 
 	if (Input::Get().GetKeyDown(VK_LEFT))
 	{
-		newPosition.x -= 1;
-		playerLook = Vector2(-1, 0);
-		if (level->HasBlockAt(newPosition))
+		Vector2 inputDirection(-1, 0);
+
+		Vector2 movePosition = GetPosition();
+		movePosition.x -= 1;
+
+		bool hasBlockInFront =
+			level->HasBlockAt(movePosition);
+
+		if (!hasBlockInFront)
 		{
-			Vector2 blockUp = newPosition;
+			playerLook = inputDirection;
+			newPosition = movePosition;
+		}
+		else if (playerLook != inputDirection)
+		{
+			playerLook = inputDirection;
+		}
+		else
+		{
+			Vector2 blockUp = movePosition;
 			blockUp.y -= 1;
 
-			bool canBlockUp = !level->HasBlockAt(blockUp);
-			if (!canBlockUp)
-			{
-				return;
-			}
-			newPosition = blockUp;
+			bool canBlockUp =
+				blockUp.y > playAreaUpBorder &&
+				!level->HasBlockAt(blockUp);
 
+			if (canBlockUp)
+			{
+				newPosition = blockUp;
+			}
 		}
 	}
 
