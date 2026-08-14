@@ -2,7 +2,6 @@
 #include <Input/Input.h>
 #include <Game/GameSetting.h>
 #include <Level/DrillerLevel.h>
-#include "../Actor/Block.h"
 #include <Render/Renderer.h>
 
 
@@ -10,12 +9,9 @@ using namespace Craft;
 
 
 Player::Player()
-    : Actor("@@@", Vector2::Zero, Color::Purple)
+    : Actor("@@@", Vector2::Zero, Color::BrightWhite)
 {
-	int x = gridWidth / 2;
-	int y = 2;
-
-    SetPosition(Vector2(x, y));
+	SetPosition(Vector2(gridWidth / 2, 2));
 	
 }
 
@@ -83,7 +79,7 @@ void Player::Tick(float deltaTime)
 		
 
 		bool canFall = fallPosition.y < worldHeight &&
-			!level->HasBlockAt(fallPosition);
+			!level->GetBlockAt(fallPosition);
 
 		if (canFall)
 		{
@@ -102,31 +98,7 @@ void Player::Tick(float deltaTime)
 		Vector2 destroyPosition = GetPosition();
 		destroyPosition.x += playerLook.x;
 		destroyPosition.y += playerLook.y;
-		std::shared_ptr<Block> targetBlock = level->GetBlockAt(destroyPosition);
-
-		std::vector<std::shared_ptr<Block>> connectedBlocks =
-			level->FindConnectedBlocks(destroyPosition);
-		if (!connectedBlocks.empty())
-		{
-			if (targetBlock->GetColor() == Block::SetColor::Dust)
-			{
-				level->ConsumeOxygen(20.0f);
-			}
-			else if (targetBlock->GetColor() == Block::SetColor::Oxygen)
-			{
-				level->RestoreOxygen();
-			}
-			else
-			{
-				level->ConsumeOxygen(3.0f);
-			}
-			level->AddScore(static_cast<int>(connectedBlocks.size()) * 10);
-		}
-
-		for (const std::shared_ptr<Block>& block : connectedBlocks)
-		{
-			block->Destroy();
-		}
+		level->DrillBlockAt(destroyPosition);
 	}
 
 	if (Input::Get().GetKeyDown(VK_RIGHT))
@@ -137,7 +109,7 @@ void Player::Tick(float deltaTime)
 		movePosition.x += 1;
 
 		bool hasBlockInFront =
-			level->HasBlockAt(movePosition);
+			level->GetBlockAt(movePosition) != nullptr;
 
 		if (!hasBlockInFront)
 		{
@@ -155,7 +127,7 @@ void Player::Tick(float deltaTime)
 
 			bool canBlockUp =
 				blockUp.y > playAreaUpBorder &&
-				!level->HasBlockAt(blockUp);
+				!level->GetBlockAt(blockUp);
 
 			if (canBlockUp)
 			{
@@ -172,7 +144,7 @@ void Player::Tick(float deltaTime)
 		movePosition.x -= 1;
 
 		bool hasBlockInFront =
-			level->HasBlockAt(movePosition);
+			level->GetBlockAt(movePosition) != nullptr;
 
 		if (!hasBlockInFront)
 		{
@@ -190,7 +162,7 @@ void Player::Tick(float deltaTime)
 
 			bool canBlockUp =
 				blockUp.y > playAreaUpBorder &&
-				!level->HasBlockAt(blockUp);
+				!level->GetBlockAt(blockUp);
 
 			if (canBlockUp)
 			{
@@ -207,25 +179,6 @@ void Player::Tick(float deltaTime)
 	{
 		playerLook = Vector2(0, -1);
 	}
-	//if (Input::Get().GetKeyDown(VK_UP))
-	//{
-	//	newPosition.y -= 1;
-	//
-	//	if (level->HasBlockAt(newPosition))
-	//	{
-	//		return;
-	//	}
-	//}
-	//if (Input::Get().GetKeyDown(VK_DOWN))
-	//{
-	//	newPosition.y += 1;
-	//
-	//	if (level->HasBlockAt(newPosition))
-	//	{
-	//		return;
-	//	}
-	//}
-
 	// 경계를 벗어났는지 체크
 	bool isInside =
 		newPosition.x >= 0 &&

@@ -38,11 +38,6 @@ public:
 
 	void ChangeState(GameState newState);
 
-	GameState GetState() const
-	{
-		return state;
-	}
-
 private:
 	std::vector<std::shared_ptr<Craft::Level>> levelList;
 

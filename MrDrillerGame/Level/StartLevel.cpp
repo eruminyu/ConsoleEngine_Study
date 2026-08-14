@@ -1,4 +1,4 @@
-#include "StartLevel.h"
+﻿#include "StartLevel.h"
 #include <Engine/Engine.h>
 #include <Game/DrillerGame.h>
 #include <Input/Input.h>
@@ -37,7 +37,7 @@ void StartLevel::Tick(float deltaTime)
 void StartLevel::Draw()
 {
 	Renderer::Get().Submit("========================================", Vector2(20, 6), Color::Cyan);
-	Renderer::Get().Submit("          MR. DRILLER", Vector2(20, 8), Color::Yellow);
+	Renderer::Get().Submit("          MR. DRILLER-C", Vector2(20, 8), Color::Yellow);
 	Renderer::Get().Submit("========================================", Vector2(20, 10), Color::Cyan);
 	Renderer::Get().Submit(
 		selectedMenuIndex == 0 ? "> GAME START" : "  GAME START",

@@ -23,10 +23,10 @@ public:
 
 	bool IsColorBlock() const
 	{
-		return color == SetColor::Red
-			|| color == SetColor::Blue
-			|| color == SetColor::Green
-			|| color == SetColor::Yellow;
+		return blockColor == SetColor::Red
+			|| blockColor == SetColor::Blue
+			|| blockColor == SetColor::Green
+			|| blockColor == SetColor::Yellow;
 	}
 
 	Block(const Craft::Vector2& position, SetColor color);
@@ -35,18 +35,16 @@ public:
 public:
 	SetColor GetColor() const
 	{
-		return color;
+		return blockColor;
 	}
 	
 
 
 private:
-	virtual void Tick(float deltaTime) override;
-
 	static Craft::Color ChangeColor(SetColor color);
 
 	
-	SetColor color;
+	SetColor blockColor;
 
 
 

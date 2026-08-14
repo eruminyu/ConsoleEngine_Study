@@ -1,4 +1,4 @@
-#include "UIActor.h"
+﻿#include "UIActor.h"
 #include <Game/GameSetting.h>
 #include <Level/DrillerLevel.h>
 #include <Render/Renderer.h>
@@ -21,7 +21,7 @@ void UIActor::Draw()
 
 	const int filledCount = static_cast<int>(level->GetOxygen() / 10.0f);
 	const int uiX = dividerX + 2;
-	DrawText("[ MR. DRILLER ]", uiX + 1, 1, Color::Yellow);
+	DrawText("[ MR. DRILLER-C ]", uiX + 1, 1, Color::Yellow);
 
 	DrawSection("STATUS", uiX, 3);
 	DrawText(

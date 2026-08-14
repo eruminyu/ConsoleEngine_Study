@@ -1,7 +1,7 @@
 ﻿#include "DrillerLevel.h"
 #include <Actor/Player.h>
-//#include <Actor/Block.h>
-#include "../Actor/Block.h"
+#include <Actor/Block.h>
+//#include "../Actor/Block.h"
 #include <Game/GameSetting.h>
 #include <Util/Util.h>
 
@@ -15,6 +15,7 @@
 #include <Game/DrillerGame.h>
 #include <limits>
 #include <queue>
+#include <algorithm>
 
 using namespace Craft;
 
@@ -32,25 +33,8 @@ void DrillerLevel::OnInitialized()
 	routeInitialDirection = Util::RandomRange(0, 1) == 0 ? -1 : 1;
 
 	player = SpawnActor<Player>();
-	ui = SpawnActor<UIActor>();
+	SpawnActor<UIActor>();
 	GenerateRowsThrough(24);
-	//SpawnActor<Block>(Vector2(24, 7));
-	//SpawnActor<Block>(Vector2(20, 10));
-	//SpawnActor<Block>(Vector2(25, 6));
-	//SpawnActor<Block>(Vector2(20, 5));
-
-
-	//SpawnActor<Block>(Vector2(26, 10), randomColor);
-	//SpawnActor<Block>(Vector2(27, 10), Block::SetColor::Green);
-	//SpawnActor<Block>(Vector2(28, 10), Block::SetColor::Yellow);
-	//SpawnActor<Block>(Vector2(29, 10), Block::SetColor::Red);
-	//
-	//SpawnActor<Block>(Vector2(26, 12), Block::SetColor::Blue);
-	//SpawnActor<Block>(Vector2(27, 12), Block::SetColor::Green);
-	//SpawnActor<Block>(Vector2(28, 12), Block::SetColor::Yellow);
-	//SpawnActor<Block>(Vector2(29, 12), Block::SetColor::Red);
-
-
 }
 
 void DrillerLevel::Tick(float deltaTime)
@@ -74,6 +58,7 @@ void DrillerLevel::Tick(float deltaTime)
 	}
 
 	Level::Tick(deltaTime);
+	UpdateCameraOffset();
 	if (!IsPlaying())
 	{
 		return;
@@ -93,11 +78,11 @@ void DrillerLevel::Tick(float deltaTime)
 
 	if (GetDepth() >= targetDepth)
 	{
-		isGameClear = true;
+		gameResult = GameResult::GameClear;
 	}
 	else if (oxygen <= 0.0f)
 	{
-		isGameOver = true;
+		gameResult = GameResult::GameOver;
 	}
 }
 
@@ -152,11 +137,7 @@ void DrillerLevel::CleanupBlocksAboveView()
 		return;
 	}
 
-	const int calculatedCameraY = std::clamp(
-		player->GetPosition().y - visibleGridRows / 3,
-		0,
-		worldHeight - visibleGridRows);
-	const int deleteBeforeY = calculatedCameraY - 10;
+	const int deleteBeforeY = cameraOffsetY - 10;
 	if (deleteBeforeY <= 0)
 	{
 		return;
@@ -413,7 +394,8 @@ void DrillerLevel::UpdateBlockGravity(float deltaTime)
 			continue;
 		}
 
-		std::vector<std::shared_ptr<Block>> group = FindColorGroup(block);
+		std::vector<std::shared_ptr<Block>> group =
+			FindConnectedBlocks(block->GetPosition());
 		processedBlocks.insert(processedBlocks.end(), group.begin(), group.end());
 
 		bool canFall = true;
@@ -487,65 +469,14 @@ void DrillerLevel::UpdateBlockGravity(float deltaTime)
 			block->SetPosition(newPosition);
 			if (IsPlayerAt(newPosition))
 			{
-				isGameOver = true;
+				gameResult = GameResult::GameOver;
 			}
 		}
 	}
 }
-
-std::vector<std::shared_ptr<Block>> DrillerLevel::FindColorGroup(
-	const std::shared_ptr<Block>& startBlock) const
-{
-	std::vector<std::shared_ptr<Block>> group{ startBlock };
-	if (!startBlock->IsColorBlock())
-	{
-		return group;
-	}
-
-	for (size_t index = 0; index < group.size(); ++index)
-	{
-		const Vector2 position = group[index]->GetPosition();
-		const Vector2 neighborPositions[4] =
-		{
-			Vector2(position.x + 1, position.y),
-			Vector2(position.x - 1, position.y),
-			Vector2(position.x, position.y + 1),
-			Vector2(position.x, position.y - 1)
-		};
-
-		for (const Vector2& neighborPosition : neighborPositions)
-		{
-			const std::shared_ptr<Block> neighbor = GetBlockAt(neighborPosition);
-			if (!neighbor
-				|| !neighbor->IsColorBlock()
-				|| neighbor->GetColor() != startBlock->GetColor()
-				|| std::find(group.begin(), group.end(), neighbor) != group.end())
-			{
-				continue;
-			}
-			group.emplace_back(neighbor);
-		}
-	}
-
-	return group;
-}
-
-
-
-
-
-
 
 void DrillerLevel::Draw()
 {
-	if (player)
-	{
-		cameraOffsetY = std::clamp(
-			player->GetPosition().y - visibleGridRows / 3,
-			0,
-			worldHeight - visibleGridRows);
-	}
-
 	Level::Draw();
 
 
@@ -580,6 +511,19 @@ void DrillerLevel::Draw()
 
 }
 
+void DrillerLevel::UpdateCameraOffset()
+{
+	if (!player)
+	{
+		return;
+	}
+
+	cameraOffsetY = std::clamp(
+		player->GetPosition().y - visibleGridRows / 3,
+		0,
+		worldHeight - visibleGridRows);
+}
+
 Vector2 DrillerLevel::WorldToScreen(const Vector2& worldPosition) const
 {
 	return Vector2(
@@ -605,40 +549,9 @@ int DrillerLevel::GetDepth() const
 	return depth > 0 ? depth : 0;
 }
 
-bool DrillerLevel::HasBlockAt(const Craft::Vector2& position) const
-{
-	for (const auto& actor : actorList)
-	{
-		if (!actor->IsActive() || !actor->IsTypeOf<Block>())
-		{
-			continue;
-		}
-
-		if (actor->GetPosition() == position)
-		{
-			return true;
-		}
-
-	}
-	return false;
-}
-
 bool DrillerLevel::IsPlayerAt(const Craft::Vector2& position) const
 {
-	for (const auto& actor : actorList)
-	{
-		if (!actor->IsActive() || !actor->IsTypeOf<Player>())
-		{
-			continue;
-		}
-
-		if (actor->GetPosition() == position)
-		{
-			return true;
-		}
-	}
-
-	return false;
+	return player && player->IsActive() && player->GetPosition() == position;
 }
 
 std::shared_ptr<Block> DrillerLevel::GetBlockAt(const Craft::Vector2& position) const

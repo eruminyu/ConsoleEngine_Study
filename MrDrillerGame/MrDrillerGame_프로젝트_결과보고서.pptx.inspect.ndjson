@@ -1,0 +1,360 @@
+{"kind":"deck","id":"pr/8bw5y9","name":"Deck"}
+{"kind":"layout","layoutId":"55953fa7-31db-4d11-b5d4-d167ce7516f3","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"0cce7769-2005-413e-8c7b-b1ce9190be28","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/lsrsiv","slide":1,"title":"K-DIGITAL TRAINING · TEAM PROJECT","textShapes":7}
+{"kind":"textbox","id":"sh/tojads3q","slide":1,"text":"K-DIGITAL TRAINING · TEAM PROJECT","textPreview":"K-DIGITAL TRAINING · TEAM PROJECT","textChars":33,"textLines":1,"bbox":[72,58,700,30]}
+{"kind":"textbox","id":"sh/ml8b2x4z","slide":1,"text":"콘솔 엔진으로 완성한\nMrDrillerGame","textPreview":"콘솔 엔진으로 완성한 | MrDrillerGame","textChars":25,"textLines":2,"bbox":[72,145,760,150]}
+{"kind":"textbox","id":"sh/7mhsb2lk","slide":1,"text":"블록 상호작용, 중력, 스크롤, 산소 시스템을 결합한 C++ 콘솔 게임","textPreview":"블록 상호작용, 중력, 스크롤, 산소 시스템을 결합한 C++ 콘솔 게임","textChars":39,"textLines":1,"bbox":[76,322,800,60]}
+{"kind":"shape","id":"sh/grat8721","slide":1,"bbox":[930,100,78,54]}
+{"kind":"shape","id":"sh/hcjuhc3m","slide":1,"bbox":[1022,166,78,54]}
+{"kind":"shape","id":"sh/upsb6xkb","slide":1,"bbox":[930,232,78,54]}
+{"kind":"shape","id":"sh/vq1sf2lw","slide":1,"bbox":[1022,298,78,54]}
+{"kind":"shape","id":"sh/4futcr2d","slide":1,"bbox":[930,364,78,54]}
+{"kind":"shape","id":"sh/5g3ulc3y","slide":1,"bbox":[1022,430,78,54]}
+{"kind":"shape","id":"sh/dcjetgzu","slide":1,"bbox":[930,496,78,54]}
+{"kind":"textbox","id":"sh/cbadkbi9","slide":1,"text":"훈련기관  ____________________","textPreview":"훈련기관  ____________________","textChars":26,"textLines":1,"bbox":[76,520,400,32]}
+{"kind":"textbox","id":"sh/bahwr6ho","slide":1,"text":"팀명      ____________________","textPreview":"팀명      ____________________","textChars":28,"textLines":1,"bbox":[76,560,400,32]}
+{"kind":"textbox","id":"sh/q98vil03","slide":1,"text":"팀원      ____________________","textPreview":"팀원      ____________________","textChars":28,"textLines":1,"bbox":[76,600,620,32]}
+{"kind":"textbox","id":"sh/lgjex0zq","slide":1,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/lsrsiv","slide":1,"text":""}
+{"kind":"slide","id":"sl/506prk","slide":2,"title":"01 PROJECT OVERVIEW","textShapes":19}
+{"kind":"textbox","id":"sh/29gn2t4b","slide":2,"text":"01 PROJECT OVERVIEW","textPreview":"01 PROJECT OVERVIEW","textChars":19,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/pc76xo32","slide":2,"text":"한 칸의 이동에서 시작해 ‘게임 규칙의 연결’을 완성했다","textPreview":"한 칸의 이동에서 시작해 ‘게임 규칙의 연결’을 완성했다","textChars":31,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/oby54jmh","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/be9ozyls","slide":2,"bbox":[72,142,1136,2]}
+{"kind":"textbox","id":"sh/qdgn6t4n","slide":2,"text":"프로젝트 목표","textPreview":"프로젝트 목표","textChars":7,"textLines":1,"bbox":[72,176,300,32]}
+{"kind":"textbox","id":"sh/dgr6183y","slide":2,"text":"수업에서 구현한 CraftEngine을 기반으로 Mr. Driller의 핵심 플레이를 콘솔 환경에 재구성한다.","textPreview":"수업에서 구현한 CraftEngine을 기반으로 Mr. Driller의 핵심 플레이를 콘솔 환경에 재구성한다.","textChars":61,"textLines":1,"bbox":[72,216,600,82]}
+{"kind":"textbox","id":"sh/cfi583md","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[72,322,24,32]}
+{"kind":"textbox","id":"sh/zi9o3yl4","slide":2,"text":"월드 좌표와 화면 좌표를 분리해 세로 스크롤 구현","textPreview":"월드 좌표와 화면 좌표를 분리해 세로 스크롤 구현","textChars":27,"textLines":1,"bbox":[100,322,532,42]}
+{"kind":"textbox","id":"sh/yh0nad4j","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[72,374,24,32]}
+{"kind":"textbox","id":"sh/0fil8ny1","slide":2,"text":"플레이어 이동·드릴·중력과 블록 충돌 규칙 결합","textPreview":"플레이어 이동·드릴·중력과 블록 충돌 규칙 결합","textChars":26,"textLines":1,"bbox":[100,374,532,42]}
+{"kind":"textbox","id":"sh/1gbm1szm","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[72,426,24,32]}
+{"kind":"textbox","id":"sh/ed036d0v","slide":2,"text":"산소·점수·깊이·클리어/게임오버 상태를 UI와 연결","textPreview":"산소·점수·깊이·클리어/게임오버 상태를 UI와 연결","textChars":28,"textLines":1,"bbox":[100,426,532,42]}
+{"kind":"shape","id":"sh/ze94zihg","slide":2,"bbox":[720,186,488,390]}
+{"kind":"shape","id":"sh/oj2lc7yx","slide":2,"bbox":[760,222,105,34]}
+{"kind":"textbox","id":"sh/9kbm5czi","slide":2,"text":"C++","textPreview":"C++","textChars":3,"textLines":1,"bbox":[760,222,105,34]}
+{"kind":"shape","id":"sh/mhk3axgr","slide":2,"bbox":[878,222,150,34]}
+{"kind":"textbox","id":"sh/nit432hc","slide":2,"text":"Visual Studio","textPreview":"Visual Studio","textChars":13,"textLines":1,"bbox":[878,222,150,34]}
+{"kind":"shape","id":"sh/w72lg7y9","slide":2,"bbox":[1040,222,120,34]}
+{"kind":"textbox","id":"sh/x8vm9czu","slide":2,"text":"Console","textPreview":"Console","textChars":7,"textLines":1,"bbox":[1040,222,120,34]}
+{"kind":"textbox","id":"sh/54rmtcry","slide":2,"text":"특화 포인트","textPreview":"특화 포인트","textChars":6,"textLines":1,"bbox":[760,292,360,34]}
+{"kind":"textbox","id":"sh/k3il07qd","slide":2,"text":"단순한 캐릭터 이동을 넘어, 블록 그룹 탐색·낙하 순서·산소 자원·카메라 이동이 한 프레임 안에서 일관되게 작동하도록 설계했다.","textPreview":"단순한 캐릭터 이동을 넘어, 블록 그룹 탐색·낙하 순서·산소 자원·카메라 이동이 한 프레임 안에서 일관되게 작동하도록 설계했다.","textChars":71,"textLines":1,"bbox":[760,336,392,150]}
+{"kind":"textbox","id":"sh/j2pkr29s","slide":2,"text":"목표 깊이","textPreview":"목표 깊이","textChars":5,"textLines":1,"bbox":[760,510,160,26]}
+{"kind":"textbox","id":"sh/i1g3yx87","slide":2,"text":"50 m","textPreview":"50 m","textChars":4,"textLines":1,"bbox":[760,538,150,50]}
+{"kind":"textbox","id":"sh/tsrmxcru","slide":2,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/506prk","slide":2,"text":""}
+{"kind":"slide","id":"sl/yxnsyn","slide":3,"title":"02 TEAM & ROLES","textShapes":20}
+{"kind":"textbox","id":"sh/5obu18v6","slide":3,"text":"02 TEAM & ROLES","textPreview":"02 TEAM & ROLES","textChars":15,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/i1kbqdcf","slide":3,"text":"확인되지 않은 인적사항은 제출 전에 직접 입력한다","textPreview":"확인되지 않은 인적사항은 제출 전에 직접 입력한다","textChars":27,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/j2tszyd0","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/sr2twnuh","slide":3,"bbox":[72,142,1136,2]}
+{"kind":"shape","id":"sh/tsvu5sv2","slide":3,"bbox":[72,190,268,72]}
+{"kind":"textbox","id":"sh/6pkbudcr","slide":3,"text":"훈련생","textPreview":"훈련생","textChars":3,"textLines":1,"bbox":[86,198,240,56]}
+{"kind":"shape","id":"sh/rqtc3idw","slide":3,"bbox":[340,190,220,72]}
+{"kind":"textbox","id":"sh/8vitkjud","slide":3,"text":"역할","textPreview":"역할","textChars":2,"textLines":1,"bbox":[354,198,192,56]}
+{"kind":"shape","id":"sh/9wratovy","slide":3,"bbox":[560,190,648,72]}
+{"kind":"textbox","id":"sh/9ova9cja","slide":3,"text":"담당 업무","textPreview":"담당 업무","textChars":5,"textLines":1,"bbox":[574,198,620,56]}
+{"kind":"shape","id":"sh/8nmt07i5","slide":3,"bbox":[72,278,268,72]}
+{"kind":"textbox","id":"sh/7mds721k","slide":3,"text":"________________","textPreview":"________________","textChars":16,"textLines":1,"bbox":[86,286,240,56]}
+{"kind":"shape","id":"sh/ml4byx0z","slide":3,"bbox":[340,278,220,72]}
+{"kind":"textbox","id":"sh/hsfadcjm","slide":3,"text":"________________","textPreview":"________________","textChars":16,"textLines":1,"bbox":[354,286,192,56]}
+{"kind":"shape","id":"sh/wr6t47i1","slide":3,"bbox":[560,278,648,72]}
+{"kind":"textbox","id":"sh/vqxsb21g","slide":3,"text":"기획 / 게임 구조 설계 / C++ 구현","textPreview":"기획 / 게임 구조 설계 / C++ 구현","textChars":22,"textLines":1,"bbox":[574,286,620,56]}
+{"kind":"shape","id":"sh/upob2h0v","slide":3,"bbox":[72,366,268,72]}
+{"kind":"textbox","id":"sh/5gfahwji","slide":3,"text":"________________","textPreview":"________________","textChars":16,"textLines":1,"bbox":[86,374,240,56]}
+{"kind":"shape","id":"sh/4f6t8rix","slide":3,"bbox":[340,366,220,72]}
+{"kind":"textbox","id":"sh/obyl0zul","slide":3,"text":"________________","textPreview":"________________","textChars":16,"textLines":1,"bbox":[354,374,192,56]}
+{"kind":"shape","id":"sh/pc7mt4b6","slide":3,"bbox":[560,366,648,72]}
+{"kind":"textbox","id":"sh/29g3ypcf","slide":3,"text":"UI / 테스트 / 발표 자료","textPreview":"UI / 테스트 / 발표 자료","textChars":16,"textLines":1,"bbox":[574,374,620,56]}
+{"kind":"shape","id":"sh/3ap4rud0","slide":3,"bbox":[72,454,268,72]}
+{"kind":"textbox","id":"sh/czil4zuh","slide":3,"text":"________________","textPreview":"________________","textChars":16,"textLines":1,"bbox":[86,462,240,56]}
+{"kind":"shape","id":"sh/d0rmx4b2","slide":3,"bbox":[340,454,220,72]}
+{"kind":"textbox","id":"sh/qxg32pcr","slide":3,"text":"멘토","textPreview":"멘토","textChars":2,"textLines":1,"bbox":[354,462,192,56]}
+{"kind":"shape","id":"sh/by94vutc","slide":3,"bbox":[560,454,648,72]}
+{"kind":"textbox","id":"sh/s3elsfud","slide":3,"text":"피드백 / 질의응답","textPreview":"피드백 / 질의응답","textChars":10,"textLines":1,"bbox":[574,462,620,56]}
+{"kind":"textbox","id":"sh/t4nmlkvy","slide":3,"text":"프로젝트 형태","textPreview":"프로젝트 형태","textChars":7,"textLines":1,"bbox":[72,570,190,28]}
+{"kind":"textbox","id":"sh/vydoridg","slide":3,"text":"개인/팀 여부  ____________________","textPreview":"개인/팀 여부  ____________________","textChars":29,"textLines":1,"bbox":[280,566,390,34]}
+{"kind":"textbox","id":"sh/ux47ydwv","slide":3,"text":"멘토 지원","textPreview":"멘토 지원","textChars":5,"textLines":1,"bbox":[720,570,160,28]}
+{"kind":"textbox","id":"sh/h0v6t8vm","slide":3,"text":"____________________________","textPreview":"____________________________","textChars":28,"textLines":1,"bbox":[880,566,328,34]}
+{"kind":"textbox","id":"sh/wzmp0ne1","slide":3,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/yxnsyn","slide":3,"text":""}
+{"kind":"slide","id":"sl/m7a0vn","slide":4,"title":"03 PROCESS","textShapes":25}
+{"kind":"textbox","id":"sh/t87294fm","slide":4,"text":"03 PROCESS","textPreview":"03 PROCESS","textChars":10,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/65gjypgv","slide":4,"text":"작은 기능을 검증한 뒤 다음 규칙을 얹는 방식으로 진행했다","textPreview":"작은 기능을 검증한 뒤 다음 규칙을 얹는 방식으로 진행했다","textChars":32,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/76pk7uxg","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/k3y1wfyp","slide":4,"bbox":[72,142,1136,2]}
+{"kind":"shape","id":"sh/54725kfa","slide":4,"bbox":[72,220,198,270]}
+{"kind":"textbox","id":"sh/i1wjupgz","slide":4,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[90,238,42,42]}
+{"kind":"textbox","id":"sh/j25k3axk","slide":4,"text":"화면 구역","textPreview":"화면 구역","textChars":5,"textLines":1,"bbox":[90,298,162,38]}
+{"kind":"textbox","id":"sh/wze1sfyt","slide":4,"text":"플레이/UI 영역과 좌표계","textPreview":"플레이/UI 영역과 좌표계","textChars":14,"textLines":1,"bbox":[90,352,162,92]}
+{"kind":"textbox","id":"sh/x0n21kfe","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[269,318,28,40]}
+{"kind":"shape","id":"sh/p83ilsr6","slide":4,"bbox":[298,220,198,270]}
+{"kind":"textbox","id":"sh/o7uhsnal","slide":4,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[316,238,42,42]}
+{"kind":"textbox","id":"sh/n6l0ji9g","slide":4,"text":"기본 조작","textPreview":"기본 조작","textChars":5,"textLines":1,"bbox":[316,298,162,38]}
+{"kind":"textbox","id":"sh/25czqdsv","slide":4,"text":"플레이어 이동·경계·충돌","textPreview":"플레이어 이동·경계·충돌","textChars":13,"textLines":1,"bbox":[316,352,162,92]}
+{"kind":"textbox","id":"sh/143ihsra","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[495,318,28,40]}
+{"kind":"shape","id":"sh/03uhonap","slide":4,"bbox":[524,220,198,270]}
+{"kind":"textbox","id":"sh/f21gfi94","slide":4,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[542,238,42,42]}
+{"kind":"textbox","id":"sh/e1szmdsj","slide":4,"text":"핵심 규칙","textPreview":"핵심 규칙","textChars":5,"textLines":1,"bbox":[542,298,162,38]}
+{"kind":"textbox","id":"sh/d0jyd8ry","slide":4,"text":"드릴·특수 블록·산소","textPreview":"드릴·특수 블록·산소","textChars":11,"textLines":1,"bbox":[542,352,162,92]}
+{"kind":"textbox","id":"sh/szahk3at","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[721,318,28,40]}
+{"kind":"shape","id":"sh/4jeh03i9","slide":4,"bbox":[750,220,198,270]}
+{"kind":"textbox","id":"sh/5knit8zu","slide":4,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[768,238,42,42]}
+{"kind":"textbox","id":"sh/ihwzyd0j","slide":4,"text":"동적 월드","textPreview":"동적 월드","textChars":5,"textLines":1,"bbox":[768,298,162,38]}
+{"kind":"textbox","id":"sh/ji50rih4","slide":4,"text":"블록 낙하·스크롤·맵 생성","textPreview":"블록 낙하·스크롤·맵 생성","textChars":14,"textLines":1,"bbox":[768,352,162,92]}
+{"kind":"textbox","id":"sh/wfuhw3id","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[947,318,28,40]}
+{"kind":"shape","id":"sh/hg3ip8zy","slide":4,"bbox":[976,220,198,270]}
+{"kind":"textbox","id":"sh/utczut07","slide":4,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[994,238,42,42]}
+{"kind":"textbox","id":"sh/vel0nyhs","slide":4,"text":"완성도","textPreview":"완성도","textChars":3,"textLines":1,"bbox":[994,298,162,38]}
+{"kind":"textbox","id":"sh/gbyh8nih","slide":4,"text":"상태 전환·자동 모드·리팩터링","textPreview":"상태 전환·자동 모드·리팩터링","textChars":16,"textLines":1,"bbox":[994,352,162,92]}
+{"kind":"textbox","id":"sh/1c7i1sz2","slide":4,"text":"수행 기간  ____________________  ~  ____________________","textPreview":"수행 기간  ____________________  ~  ____________________","textChars":52,"textLines":1,"bbox":[72,538,680,36]}
+{"kind":"textbox","id":"sh/b69k7m1k","slide":4,"text":"Git 이력: 맵/이동 → 기능 구현 → 블록 낙하·연결·파괴 → 완성 및 정리","textPreview":"Git 이력: 맵/이동 → 기능 구현 → 블록 낙하·연결·파괴 → 완성 및 정리","textChars":44,"textLines":1,"bbox":[72,592,1020,32]}
+{"kind":"textbox","id":"sh/q503y1kz","slide":4,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/m7a0vn","slide":4,"text":""}
+{"kind":"slide","id":"sl/wac9bb","slide":5,"title":"04 ARCHITECTURE","textShapes":17}
+{"kind":"textbox","id":"sh/6p436loz","slide":5,"text":"04 ARCHITECTURE","textPreview":"04 ARCHITECTURE","textChars":15,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/tcv2h07a","slide":5,"text":"엔진은 실행을 책임지고, 레벨은 게임 규칙을 조정한다","textPreview":"엔진은 실행을 책임지고, 레벨은 게임 규칙을 조정한다","textChars":29,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/sbml8v65","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/fexkjapg","slide":5,"bbox":[72,142,1136,2]}
+{"kind":"textbox","id":"sh/edo3a5ov","slide":5,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[620,252,40,46]}
+{"kind":"textbox","id":"sh/1gf2lk7m","slide":5,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[620,408,40,46]}
+{"kind":"shape","id":"sh/0f6lcf61","slide":5,"bbox":[420,182,440,76]}
+{"kind":"textbox","id":"sh/vitk76pc","slide":5,"text":"Craft::Engine","textPreview":"Craft::Engine","textChars":13,"textLines":1,"bbox":[420,182,440,76]}
+{"kind":"shape","id":"sh/uhkjy18r","slide":5,"bbox":[304,306,672,92]}
+{"kind":"textbox","id":"sh/0ze58bux","slide":5,"text":"DrillerGame","textPreview":"DrillerGame","textChars":11,"textLines":1,"bbox":[330,318,190,36]}
+{"kind":"textbox","id":"sh/10nmhgvi","slide":5,"text":"StartMenu · GamePlay · Pause 전환","textPreview":"StartMenu · GamePlay · Pause 전환","textChars":31,"textLines":1,"bbox":[530,318,420,36]}
+{"kind":"shape","id":"sh/edwn61c7","slide":5,"bbox":[72,472,354,120]}
+{"kind":"textbox","id":"sh/fy54f6dc","slide":5,"text":"Player","textPreview":"Player","textChars":6,"textLines":1,"bbox":[92,488,314,32]}
+{"kind":"textbox","id":"sh/o3y5cbu9","slide":5,"text":"이동 · 드릴 · 개인 중력","textPreview":"이동 · 드릴 · 개인 중력","textChars":15,"textLines":1,"bbox":[92,532,314,44]}
+{"kind":"shape","id":"sh/947mlgvu","slide":5,"bbox":[458,472,354,120]}
+{"kind":"textbox","id":"sh/m1wnalc3","slide":5,"text":"DrillerLevel","textPreview":"DrillerLevel","textChars":12,"textLines":1,"bbox":[478,488,314,32]}
+{"kind":"textbox","id":"sh/n254jqdo","slide":5,"text":"맵 · 산소 · 점수 · 카메라","textPreview":"맵 · 산소 · 점수 · 카메라","textChars":17,"textLines":1,"bbox":[478,532,314,44]}
+{"kind":"shape","id":"sh/47ul0rup","slide":5,"bbox":[844,472,354,120]}
+{"kind":"textbox","id":"sh/583m9wva","slide":5,"text":"Block / UI","textPreview":"Block / UI","textChars":10,"textLines":1,"bbox":[864,488,314,32]}
+{"kind":"textbox","id":"sh/54v2d8ne","slide":5,"text":"블록 속성 · 화면 정보","textPreview":"블록 속성 · 화면 정보","textChars":13,"textLines":1,"bbox":[864,532,314,44]}
+{"kind":"textbox","id":"sh/k3m14nmt","slide":5,"text":"핵심 설계","textPreview":"핵심 설계","textChars":5,"textLines":1,"bbox":[72,618,120,28]}
+{"kind":"textbox","id":"sh/j2dkbi58","slide":5,"text":"Actor는 자신의 표현과 입력을, DrillerLevel은 여러 Actor가 얽힌 규칙을 담당","textPreview":"Actor는 자신의 표현과 입력을, DrillerLevel은 여러 Actor가 얽힌 규칙을 담당","textChars":53,"textLines":1,"bbox":[206,614,960,36]}
+{"kind":"textbox","id":"sh/i14j2d4n","slide":5,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/wac9bb","slide":5,"text":""}
+{"kind":"slide","id":"sl/ily5kr","slide":6,"title":"04 IMPLEMENTATION","textShapes":11}
+{"kind":"textbox","id":"sh/4vi90j2p","slide":6,"text":"04 IMPLEMENTATION","textPreview":"04 IMPLEMENTATION","textChars":17,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/3u9srelk","slide":6,"text":"월드 좌표를 유지한 채 카메라만 움직인다","textPreview":"월드 좌표를 유지한 채 카메라만 움직인다","textChars":22,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/2t0ry9kz","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/d0baxojm","slide":6,"bbox":[72,142,1136,2]}
+{"kind":"shape","id":"sh/czi94j21","slide":6,"bbox":[72,200,510,190]}
+{"kind":"textbox","id":"sh/ry9svelg","slide":6,"text":"screenY = fieldTop\n        + (worldY - cameraOffsetY)\n        × cellHeight","textPreview":"screenY = fieldTop |         + (worldY - cameraOffsetY) |         × cellHeight","textChars":74,"textLines":3,"bbox":[94,216,466,158]}
+{"kind":"textbox","id":"sh/qx0r29kv","slide":6,"text":"worldY","textPreview":"worldY","textChars":6,"textLines":1,"bbox":[72,420,120,30]}
+{"kind":"textbox","id":"sh/14ba18ji","slide":6,"text":"게임 규칙이 사용하는 고정 좌표","textPreview":"게임 규칙이 사용하는 고정 좌표","textChars":17,"textLines":1,"bbox":[194,418,370,34]}
+{"kind":"textbox","id":"sh/0329832x","slide":6,"text":"cameraOffsetY","textPreview":"cameraOffsetY","textChars":13,"textLines":1,"bbox":[72,468,160,30]}
+{"kind":"textbox","id":"sh/ehwvul0b","slide":6,"text":"현재 화면 최상단의 월드 Y","textPreview":"현재 화면 최상단의 월드 Y","textChars":15,"textLines":1,"bbox":[240,466,330,34]}
+{"kind":"shape","id":"sh/zi5cnq1w","slide":6,"bbox":[650,188,558,376]}
+{"kind":"shape","id":"sh/0jedwvih","slide":6,"bbox":[692,220,66,38]}
+{"kind":"shape","id":"sh/1knup0j2","slide":6,"bbox":[774,220,66,38]}
+{"kind":"shape","id":"sh/mlwvy50n","slide":6,"bbox":[856,220,66,38]}
+{"kind":"shape","id":"sh/nmpcra1s","slide":6,"bbox":[938,220,66,38]}
+{"kind":"shape","id":"sh/onyd0vid","slide":6,"bbox":[1020,220,66,38]}
+{"kind":"shape","id":"sh/9o7ut0zy","slide":6,"bbox":[692,272,66,38]}
+{"kind":"shape","id":"sh/2pcbm103","slide":6,"bbox":[774,272,66,38]}
+{"kind":"shape","id":"sh/3qlcf61o","slide":6,"bbox":[856,272,66,38]}
+{"kind":"shape","id":"sh/7ih07id4","slide":6,"bbox":[938,272,66,38]}
+{"kind":"shape","id":"sh/mhojydcj","slide":6,"bbox":[1020,272,66,38]}
+{"kind":"shape","id":"sh/9kzi98va","slide":6,"bbox":[692,324,66,38]}
+{"kind":"shape","id":"sh/8jq103up","slide":6,"bbox":[774,324,66,38]}
+{"kind":"shape","id":"sh/zex03yd8","slide":6,"bbox":[856,324,66,38]}
+{"kind":"shape","id":"sh/ydozutcn","slide":6,"bbox":[938,324,66,38]}
+{"kind":"shape","id":"sh/lgfi58ve","slide":6,"bbox":[1020,324,66,38]}
+{"kind":"shape","id":"sh/kf61w3ut","slide":6,"bbox":[692,376,66,38]}
+{"kind":"shape","id":"sh/ja10f2dc","slide":6,"bbox":[774,376,66,38]}
+{"kind":"shape","id":"sh/i9sj6xcr","slide":6,"bbox":[856,376,66,38]}
+{"kind":"shape","id":"sh/0v2x0za9","slide":6,"bbox":[938,376,66,38]}
+{"kind":"shape","id":"sh/1wby9kbu","slide":6,"bbox":[1020,376,66,38]}
+{"kind":"shape","id":"sh/etkfypsj","slide":6,"bbox":[692,428,66,38]}
+{"kind":"shape","id":"sh/futg7uto","slide":6,"bbox":[774,428,66,38]}
+{"kind":"shape","id":"sh/ojmx4zal","slide":6,"bbox":[856,428,66,38]}
+{"kind":"shape","id":"sh/pkvyd4b6","slide":6,"bbox":[938,428,66,38]}
+{"kind":"shape","id":"sh/2xkf2psf","slide":6,"bbox":[1020,428,66,38]}
+{"kind":"shape","id":"sh/nitgbut0","slide":6,"bbox":[692,480,66,38]}
+{"kind":"shape","id":"sh/cnmx8jah","slide":6,"bbox":[774,480,66,38]}
+{"kind":"shape","id":"sh/xovyh4b2","slide":6,"bbox":[856,480,66,38]}
+{"kind":"shape","id":"sh/xwnyh4fi","slide":6,"bbox":[938,480,66,38]}
+{"kind":"shape","id":"sh/wvexozex","slide":6,"bbox":[1020,480,66,38]}
+{"kind":"shape","id":"sh/vu5gfuxc","slide":6,"bbox":[856,324,66,38]}
+{"kind":"textbox","id":"sh/atwfmpwr","slide":6,"text":"▼","textPreview":"▼","textChars":1,"textLines":1,"bbox":[856,317,66,50]}
+{"kind":"textbox","id":"sh/9s3ydkf6","slide":6,"text":"보이는 구간만 Draw하고, 화면 밖 블록은 월드에 유지한다","textPreview":"보이는 구간만 Draw하고, 화면 밖 블록은 월드에 유지한다","textChars":33,"textLines":1,"bbox":[680,590,500,44]}
+{"kind":"textbox","id":"sh/8ruxkfel","slide":6,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/ily5kr","slide":6,"text":""}
+{"kind":"slide","id":"sl/vtmmyi","slide":7,"title":"04 IMPLEMENTATION","textShapes":21}
+{"kind":"textbox","id":"sh/o7ixwzyp","slide":7,"text":"04 IMPLEMENTATION","textPreview":"04 IMPLEMENTATION","textChars":17,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/n69wnux4","slide":7,"text":"플레이어 입력은 ‘예정 위치 검사 → 이동 확정’ 순서로 처리한다","textPreview":"플레이어 입력은 ‘예정 위치 검사 → 이동 확정’ 순서로 처리한다","textChars":36,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/m50fupgj","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/xwret4f6","slide":7,"bbox":[72,142,1136,2]}
+{"kind":"textbox","id":"sh/wvix0zyl","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[316,270,38,42]}
+{"kind":"shape","id":"sh/bu9wrux0","slide":7,"bbox":[72,206,244,156]}
+{"kind":"textbox","id":"sh/at0fypgf","slide":7,"text":"입력","textPreview":"입력","textChars":2,"textLines":1,"bbox":[90,228,208,32]}
+{"kind":"textbox","id":"sh/d07eh0f2","slide":7,"text":"방향키 / Z","textPreview":"방향키 / Z","textChars":7,"textLines":1,"bbox":[90,278,208,52]}
+{"kind":"textbox","id":"sh/czydofyh","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[598,270,38,42]}
+{"kind":"shape","id":"sh/q14jihwn","slide":7,"bbox":[354,206,244,156]}
+{"kind":"textbox","id":"sh/r2d0bmd8","slide":7,"text":"예정 위치","textPreview":"예정 위치","textChars":5,"textLines":1,"bbox":[372,228,208,32]}
+{"kind":"textbox","id":"sh/s3m1kred","slide":7,"text":"경계·블록 검사","textPreview":"경계·블록 검사","textChars":8,"textLines":1,"bbox":[372,278,208,52]}
+{"kind":"textbox","id":"sh/d4fidwvy","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[880,270,38,42]}
+{"kind":"shape","id":"sh/e5ojm1cj","slide":7,"bbox":[636,206,244,156]}
+{"kind":"textbox","id":"sh/f6xkf6d4","slide":7,"text":"행동 결정","textPreview":"행동 결정","textChars":5,"textLines":1,"bbox":[654,228,208,32]}
+{"kind":"textbox","id":"sh/0761orup","slide":7,"text":"이동 / 1칸 오르기 / 드릴","textPreview":"이동 / 1칸 오르기 / 드릴","textChars":16,"textLines":1,"bbox":[654,278,208,52]}
+{"kind":"shape","id":"sh/18f2hwva","slide":7,"bbox":[918,206,244,156]}
+{"kind":"textbox","id":"sh/29ojq1cv","slide":7,"text":"상태 반영","textPreview":"상태 반영","textChars":5,"textLines":1,"bbox":[936,228,208,32]}
+{"kind":"textbox","id":"sh/nuxkj6d0","slide":7,"text":"위치·점수·산소","textPreview":"위치·점수·산소","textChars":8,"textLines":1,"bbox":[936,278,208,52]}
+{"kind":"shape","id":"sh/zyh076t8","slide":7,"bbox":[72,420,520,170]}
+{"kind":"textbox","id":"sh/yx8ze1sn","slide":7,"text":"Vector2 next = GetPosition();\n// 입력으로 next 변경\n// 충돌과 경계를 검사\nSetPosition(next);","textPreview":"Vector2 next = GetPosition(); | // 입력으로 next 변경 | // 충돌과 경계를 검사 | SetPosition(next);","textChars":78,"textLines":4,"bbox":[94,436,476,138]}
+{"kind":"textbox","id":"sh/l0zi9gbe","slide":7,"text":"개발 중 발견한 핵심","textPreview":"개발 중 발견한 핵심","textChars":11,"textLines":1,"bbox":[650,426,430,32]}
+{"kind":"textbox","id":"sh/kzq1gbat","slide":7,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[650,472,24,32]}
+{"kind":"textbox","id":"sh/bax036tc","slide":7,"text":"변경할 좌표는 if문 밖에서 한 번만 만든다","textPreview":"변경할 좌표는 if문 밖에서 한 번만 만든다","textChars":24,"textLines":1,"bbox":[678,472,482,42]}
+{"kind":"textbox","id":"sh/a9oza1sr","slide":7,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[650,524,24,32]}
+{"kind":"textbox","id":"sh/xwzi5wbi","slide":7,"text":"중력 타이머와 입력 처리를 분리해 조작을 유지한다","textPreview":"중력 타이머와 입력 처리를 분리해 조작을 유지한다","textChars":27,"textLines":1,"bbox":[678,524,492,42]}
+{"kind":"textbox","id":"sh/cbqhcbax","slide":7,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/vtmmyi","slide":7,"text":""}
+{"kind":"slide","id":"sl/uokn62","slide":8,"title":"04 IMPLEMENTATION","textShapes":13}
+{"kind":"textbox","id":"sh/d87ml4ba","slide":8,"text":"04 IMPLEMENTATION","textPreview":"04 IMPLEMENTATION","textChars":17,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/qlw3apsz","slide":8,"text":"블록 하나를 제거하면 연결·자원·중력이 연쇄적으로 반응한다","textPreview":"블록 하나를 제거하면 연결·자원·중력이 연쇄적으로 반응한다","textChars":32,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/rmp4jutk","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/4jel8fat","slide":8,"bbox":[72,142,1136,2]}
+{"kind":"shape","id":"sh/pknmhkbe","slide":8,"bbox":[72,190,750,82]}
+{"kind":"shape","id":"sh/2hw36psn","slide":8,"bbox":[72,190,10,82]}
+{"kind":"textbox","id":"sh/3i54fat8","slide":8,"text":"연결 탐색","textPreview":"연결 탐색","textChars":5,"textLines":1,"bbox":[104,202,168,28]}
+{"kind":"textbox","id":"sh/gfel4fax","slide":8,"text":"상하좌우 같은 색 블록을 BFS로 수집","textPreview":"상하좌우 같은 색 블록을 BFS로 수집","textChars":21,"textLines":1,"bbox":[278,202,516,56]}
+{"kind":"shape","id":"sh/hgnmdkbi","slide":8,"bbox":[72,294,750,82]}
+{"kind":"shape","id":"sh/5w325wzm","slide":8,"bbox":[72,294,10,82]}
+{"kind":"textbox","id":"sh/4vulwry1","slide":8,"text":"블록 효과","textPreview":"블록 효과","textChars":5,"textLines":1,"bbox":[104,306,168,28]}
+{"kind":"textbox","id":"sh/julk3mhg","slide":8,"text":"일반 -3 / 먼지 -20 / 산소 100% 회복","textPreview":"일반 -3 / 먼지 -20 / 산소 100% 회복","textChars":27,"textLines":1,"bbox":[278,306,516,56]}
+{"kind":"shape","id":"sh/itc3uhgv","slide":8,"bbox":[72,398,750,82]}
+{"kind":"shape","id":"sh/h8321czq","slide":8,"bbox":[72,398,10,82]}
+{"kind":"textbox","id":"sh/w7u1sry5","slide":8,"text":"점수 반영","textPreview":"점수 반영","textChars":5,"textLines":1,"bbox":[104,410,168,28]}
+{"kind":"textbox","id":"sh/v61kzmhk","slide":8,"text":"제거 블록 수 × 10점","textPreview":"제거 블록 수 × 10점","textChars":13,"textLines":1,"bbox":[278,410,516,56]}
+{"kind":"shape","id":"sh/u5sjqhgz","slide":8,"bbox":[72,502,750,82]}
+{"kind":"shape","id":"sh/94j2xcze","slide":8,"bbox":[72,502,10,82]}
+{"kind":"textbox","id":"sh/83a1o7yt","slide":8,"text":"낙하 처리","textPreview":"낙하 처리","textChars":5,"textLines":1,"bbox":[104,514,168,28]}
+{"kind":"textbox","id":"sh/0nel476p","slide":8,"text":"같은 그룹과 플레이어를 고려해 0.2초 주기","textPreview":"같은 그룹과 플레이어를 고려해 0.2초 주기","textChars":24,"textLines":1,"bbox":[278,514,516,56]}
+{"kind":"shape","id":"sh/l8n2dc7a","slide":8,"bbox":[868,190,340,394]}
+{"kind":"shape","id":"sh/ylw32hoj","slide":8,"bbox":[906,228,66,54]}
+{"kind":"shape","id":"sh/zm5kb2p4","slide":8,"bbox":[992,228,66,54]}
+{"kind":"shape","id":"sh/cjul076t","slide":8,"bbox":[1078,228,66,54]}
+{"kind":"shape","id":"sh/dk329c7e","slide":8,"bbox":[906,300,66,54]}
+{"kind":"shape","id":"sh/qhcjyxon","slide":8,"bbox":[992,300,66,54]}
+{"kind":"shape","id":"sh/bilk72p8","slide":8,"bbox":[1078,300,66,54]}
+{"kind":"shape","id":"sh/wfylcr6x","slide":8,"bbox":[906,372,66,54]}
+{"kind":"shape","id":"sh/xg72lw7i","slide":8,"bbox":[992,372,66,54]}
+{"kind":"shape","id":"sh/rmtwrudw","slide":8,"bbox":[1078,372,66,54]}
+{"kind":"shape","id":"sh/6lkfypcb","slide":8,"bbox":[906,444,66,54]}
+{"kind":"shape","id":"sh/tovet4v2","slide":8,"bbox":[992,444,66,54]}
+{"kind":"shape","id":"sh/sn2x0zuh","slide":8,"bbox":[1078,444,66,54]}
+{"kind":"textbox","id":"sh/fadwvuds","slide":8,"text":"드릴 이후 빈 공간이 생기면\n블록 그룹 단위로 아래를 검사","textPreview":"드릴 이후 빈 공간이 생기면 | 블록 그룹 단위로 아래를 검사","textChars":32,"textLines":2,"bbox":[888,510,300,58]}
+{"kind":"textbox","id":"sh/e94f2pc7","slide":8,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/uokn62","slide":8,"text":""}
+{"kind":"slide","id":"sl/f902jz","slide":9,"title":"04 PROGRESS","textShapes":25}
+{"kind":"textbox","id":"sh/buxsfup0","slide":9,"text":"04 PROGRESS","textPreview":"04 PROGRESS","textChars":11,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/cv6toz6l","slide":9,"text":"기능을 추가하면서 게임의 한 프레임이 완성되었다","textPreview":"기능을 추가하면서 게임의 한 프레임이 완성되었다","textChars":26,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/dwfah476","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/254bipoj","slide":9,"bbox":[72,142,1136,2]}
+{"kind":"textbox","id":"sh/36xsbup4","slide":9,"text":"초기","textPreview":"초기","textChars":2,"textLines":1,"bbox":[72,194,100,34]}
+{"kind":"shape","id":"sh/o76tkz69","slide":9,"bbox":[182,192,560,76]}
+{"kind":"textbox","id":"sh/p8fadk7u","slide":9,"text":"화면 분할 · 플레이어/블록 배치","textPreview":"화면 분할 · 플레이어/블록 배치","textChars":18,"textLines":1,"bbox":[206,204,510,48]}
+{"kind":"textbox","id":"sh/m18bu9on","slide":9,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[94,266,34,44]}
+{"kind":"textbox","id":"sh/n2hcne58","slide":9,"text":"중간","textPreview":"중간","textChars":2,"textLines":1,"bbox":[72,320,100,34]}
+{"kind":"shape","id":"sh/f6d0nyd8","slide":9,"bbox":[182,318,560,76]}
+{"kind":"textbox","id":"sh/e54judcn","slide":9,"text":"충돌 · 중력 · 드릴 · 특수 블록","textPreview":"충돌 · 중력 · 드릴 · 특수 블록","textChars":20,"textLines":1,"bbox":[206,330,510,48]}
+{"kind":"textbox","id":"sh/18vip8vy","slide":9,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[94,392,34,44]}
+{"kind":"textbox","id":"sh/07m1w3ut","slide":9,"text":"완성","textPreview":"완성","textChars":2,"textLines":1,"bbox":[72,446,100,34]}
+{"kind":"shape","id":"sh/nux0rid4","slide":9,"bbox":[182,444,560,76]}
+{"kind":"textbox","id":"sh/294jydcj","slide":9,"text":"스크롤 · 자동 맵 · 게임 상태 · 자동 모드","textPreview":"스크롤 · 자동 맵 · 게임 상태 · 자동 모드","textChars":26,"textLines":1,"bbox":[206,456,510,48]}
+{"kind":"shape","id":"sh/pwfitsva","slide":9,"bbox":[790,190,418,380]}
+{"kind":"textbox","id":"sh/ov610nup","slide":9,"text":"현재 구현 범위","textPreview":"현재 구현 범위","textChars":8,"textLines":1,"bbox":[826,220,300,34]}
+{"kind":"textbox","id":"sh/byx0vidg","slide":9,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[826,274,24,32]}
+{"kind":"textbox","id":"sh/axoj2xcv","slide":9,"text":"Start / Pause / Restart","textPreview":"Start / Pause / Restart","textChars":23,"textLines":1,"bbox":[854,274,322,42]}
+{"kind":"textbox","id":"sh/65sval0z","slide":9,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[826,326,24,32]}
+{"kind":"textbox","id":"sh/76lcjq1k","slide":9,"text":"점수 · 깊이 · 산소 UI","textPreview":"점수 · 깊이 · 산소 UI","textChars":15,"textLines":1,"bbox":[854,326,322,42]}
+{"kind":"textbox","id":"sh/87udcvi5","slide":9,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[826,378,24,32]}
+{"kind":"textbox","id":"sh/t83ul0jq","slide":9,"text":"목표 깊이 50m","textPreview":"목표 깊이 50m","textChars":9,"textLines":1,"bbox":[854,378,322,42]}
+{"kind":"textbox","id":"sh/y1sb6103","slide":9,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[826,430,24,32]}
+{"kind":"textbox","id":"sh/j21cf61o","slide":9,"text":"Game Over / Game Clear","textPreview":"Game Over / Game Clear","textChars":22,"textLines":1,"bbox":[854,430,322,42]}
+{"kind":"textbox","id":"sh/k3ad8bi9","slide":9,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[826,482,24,32]}
+{"kind":"textbox","id":"sh/l4juhgju","slide":9,"text":"자동 경로 탐색 및 드릴","textPreview":"자동 경로 탐색 및 드릴","textChars":13,"textLines":1,"bbox":[854,482,322,42]}
+{"kind":"textbox","id":"sh/ixcvi507","slide":9,"text":"시연 영상 / 실행 화면","textPreview":"시연 영상 / 실행 화면","textChars":13,"textLines":1,"bbox":[72,602,230,28]}
+{"kind":"textbox","id":"sh/3y5cra1s","slide":9,"text":"____________________________  (제출 전 삽입)","textPreview":"____________________________  (제출 전 삽입)","textChars":39,"textLines":1,"bbox":[322,598,620,36]}
+{"kind":"textbox","id":"sh/ds7yh43a","slide":9,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/f902jz","slide":9,"text":""}
+{"kind":"slide","id":"sl/sxps9c","slide":10,"title":"04 QUALITY","textShapes":23}
+{"kind":"textbox","id":"sh/wjaxgjmt","slide":10,"text":"04 QUALITY","textPreview":"04 QUALITY","textChars":10,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/bi1wnelo","slide":10,"text":"중복을 제거해 규칙의 기준점을 하나로 만들었다","textPreview":"중복을 제거해 규칙의 기준점을 하나로 만들었다","textChars":25,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/ahsfe943","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/9wjel43i","slide":10,"bbox":[72,142,1136,2]}
+{"kind":"textbox","id":"sh/ovqxczmx","slide":10,"text":"리팩터링 결과","textPreview":"리팩터링 결과","textChars":7,"textLines":1,"bbox":[72,184,280,34]}
+{"kind":"textbox","id":"sh/nuhwjulc","slide":10,"text":"55줄 추가 · 235줄 제거","textPreview":"55줄 추가 · 235줄 제거","textChars":16,"textLines":1,"bbox":[72,226,520,54]}
+{"kind":"textbox","id":"sh/mt8fa94r","slide":10,"text":"드릴 규칙","textPreview":"드릴 규칙","textChars":5,"textLines":1,"bbox":[72,316,160,32]}
+{"kind":"textbox","id":"sh/1szeh436","slide":10,"text":"수동·자동 → DrillBlockAt()","textPreview":"수동·자동 → DrillBlockAt()","textChars":22,"textLines":1,"bbox":[238,316,430,32]}
+{"kind":"textbox","id":"sh/0rqx8zml","slide":10,"text":"블록 탐색","textPreview":"블록 탐색","textChars":5,"textLines":1,"bbox":[72,374,160,32]}
+{"kind":"textbox","id":"sh/ilsva50j","slide":10,"text":"HasBlockAt 제거 → GetBlockAt","textPreview":"HasBlockAt 제거 → GetBlockAt","textChars":26,"textLines":1,"bbox":[238,374,430,32]}
+{"kind":"textbox","id":"sh/j61w3q1o","slide":10,"text":"연결 탐색","textPreview":"연결 탐색","textChars":5,"textLines":1,"bbox":[72,432,160,32]}
+{"kind":"textbox","id":"sh/47axcvi9","slide":10,"text":"FindConnectedBlocks로 통일","textPreview":"FindConnectedBlocks로 통일","textChars":23,"textLines":1,"bbox":[238,432,430,32]}
+{"kind":"textbox","id":"sh/58je50ju","slide":10,"text":"게임 결과","textPreview":"게임 결과","textChars":5,"textLines":1,"bbox":[72,490,160,32]}
+{"kind":"textbox","id":"sh/uh8v6lk7","slide":10,"text":"bool 2개 → GameResult enum","textPreview":"bool 2개 → GameResult enum","textChars":25,"textLines":1,"bbox":[238,490,430,32]}
+{"kind":"textbox","id":"sh/vihwzq1s","slide":10,"text":"카메라","textPreview":"카메라","textChars":3,"textLines":1,"bbox":[72,548,160,32]}
+{"kind":"textbox","id":"sh/wjqd8v2d","slide":10,"text":"UpdateCameraOffset로 단일화","textPreview":"UpdateCameraOffset로 단일화","textChars":23,"textLines":1,"bbox":[238,548,430,32]}
+{"kind":"shape","id":"sh/hkze10jy","slide":10,"bbox":[724,188,484,390]}
+{"kind":"textbox","id":"sh/md8v2lkb","slide":10,"text":"검증","textPreview":"검증","textChars":2,"textLines":1,"bbox":[764,222,200,34]}
+{"kind":"textbox","id":"sh/7ehwv61g","slide":10,"text":"Debug x64 전체 빌드 성공","textPreview":"Debug x64 전체 빌드 성공","textChars":18,"textLines":1,"bbox":[764,286,390,42]}
+{"kind":"textbox","id":"sh/b6tknidc","slide":10,"text":"오류 0 · 경고 0","textPreview":"오류 0 · 경고 0","textChars":11,"textLines":1,"bbox":[764,342,390,42]}
+{"kind":"textbox","id":"sh/q5kjedwr","slide":10,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[764,420,24,32]}
+{"kind":"textbox","id":"sh/d8v2psv2","slide":10,"text":"제거된 이름의 잔여 참조 없음","textPreview":"제거된 이름의 잔여 참조 없음","textChars":16,"textLines":1,"bbox":[792,420,352,42]}
+{"kind":"textbox","id":"sh/c72lgnux","slide":10,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[764,472,24,32]}
+{"kind":"textbox","id":"sh/zadkrid8","slide":10,"text":"기존 사용자 변경 보존","textPreview":"기존 사용자 변경 보존","textChars":12,"textLines":1,"bbox":[792,472,352,42]}
+{"kind":"textbox","id":"sh/y943ixcn","slide":10,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/sxps9c","slide":10,"text":""}
+{"kind":"slide","id":"sl/hv4edk","slide":11,"title":"04 RESULT","textShapes":14}
+{"kind":"textbox","id":"sh/etkvatc3","slide":11,"text":"04 RESULT","textPreview":"04 RESULT","textChars":9,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/1wbu5obe","slide":11,"text":"콘솔 환경에서도 완결된 플레이 루프를 구현했다","textPreview":"콘솔 환경에서도 완결된 플레이 루프를 구현했다","textChars":25,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/0v2dcju9","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/nytc7ytk","slide":11,"bbox":[72,142,1136,2]}
+{"kind":"shape","id":"sh/2xkvetcz","slide":11,"bbox":[72,190,536,154]}
+{"kind":"textbox","id":"sh/p0vu98bq","slide":11,"text":"PLAY","textPreview":"PLAY","textChars":4,"textLines":1,"bbox":[96,210,170,30]}
+{"kind":"textbox","id":"sh/oz2dg3u5","slide":11,"text":"이동 · 드릴 · 1칸 오르기","textPreview":"이동 · 드릴 · 1칸 오르기","textChars":16,"textLines":1,"bbox":[96,256,480,50]}
+{"kind":"shape","id":"sh/j29cvedg","slide":11,"bbox":[640,190,536,154]}
+{"kind":"textbox","id":"sh/i10b29cv","slide":11,"text":"SURVIVE","textPreview":"SURVIVE","textChars":7,"textLines":1,"bbox":[664,210,170,30]}
+{"kind":"textbox","id":"sh/03ipsnq5","slide":11,"text":"산소 감소 · 특수 블록","textPreview":"산소 감소 · 특수 블록","textChars":13,"textLines":1,"bbox":[664,256,480,50]}
+{"kind":"shape","id":"sh/l4rq1s7q","slide":11,"bbox":[72,380,536,154]}
+{"kind":"textbox","id":"sh/e107qd8f","slide":11,"text":"DESCEND","textPreview":"DESCEND","textChars":7,"textLines":1,"bbox":[96,400,170,30]}
+{"kind":"textbox","id":"sh/z298zipk","slide":11,"text":"맵 생성 · 낙하 · 스크롤","textPreview":"맵 생성 · 낙하 · 스크롤","textChars":15,"textLines":1,"bbox":[96,446,480,50]}
+{"kind":"shape","id":"sh/87ipwnqh","slide":11,"bbox":[640,380,536,154]}
+{"kind":"textbox","id":"sh/98rq5s72","slide":11,"text":"FINISH","textPreview":"FINISH","textChars":6,"textLines":1,"bbox":[664,400,170,30]}
+{"kind":"textbox","id":"sh/m507ux8b","slide":11,"text":"50m 클리어 · 게임오버","textPreview":"50m 클리어 · 게임오버","textChars":14,"textLines":1,"bbox":[664,446,480,50]}
+{"kind":"textbox","id":"sh/n69832pw","slide":11,"text":"활용 가능성","textPreview":"활용 가능성","textChars":6,"textLines":1,"bbox":[72,594,160,30]}
+{"kind":"textbox","id":"sh/4bypk3qx","slide":11,"text":"엔진 구조·객체 책임·상태 관리·좌표 변환을 한 프로젝트에서 종합 실습","textPreview":"엔진 구조·객체 책임·상태 관리·좌표 변환을 한 프로젝트에서 종합 실습","textChars":39,"textLines":1,"bbox":[242,588,920,44]}
+{"kind":"textbox","id":"sh/pc7qt8ri","slide":11,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/hv4edk","slide":11,"text":""}
+{"kind":"slide","id":"sl/bpulrm","slide":12,"title":"05 SELF ASSESSMENT","textShapes":24}
+{"kind":"textbox","id":"sh/s7uxwbat","slide":12,"text":"05 SELF ASSESSMENT","textPreview":"05 SELF ASSESSMENT","textChars":18,"textLines":1,"bbox":[72,38,470,28]}
+{"kind":"textbox","id":"sh/76lw36to","slide":12,"text":"완성보다 더 큰 성과는 문제를 구조로 설명할 수 있게 된 것이다","textPreview":"완성보다 더 큰 성과는 문제를 구조로 설명할 수 있게 된 것이다","textChars":35,"textLines":1,"bbox":[72,70,1050,64]}
+{"kind":"textbox","id":"sh/65cvu1s3","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1138,48,70,38]}
+{"kind":"shape","id":"sh/543e1wbi","slide":12,"bbox":[72,142,1136,2]}
+{"kind":"shape","id":"sh/k3ud8rax","slide":12,"bbox":[72,190,536,286]}
+{"kind":"textbox","id":"sh/j21wzmtc","slide":12,"text":"잘한 점","textPreview":"잘한 점","textChars":4,"textLines":1,"bbox":[96,216,220,34]}
+{"kind":"textbox","id":"sh/i1sv6hsr","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[96,274,24,32]}
+{"kind":"textbox","id":"sh/p0nedgbm","slide":12,"text":"기능을 작은 단계로 나눠 검증","textPreview":"기능을 작은 단계로 나눠 검증","textChars":16,"textLines":1,"bbox":[124,274,454,42]}
+{"kind":"textbox","id":"sh/4zex4va1","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[96,332,24,32]}
+{"kind":"textbox","id":"sh/y5cfa1w3","slide":12,"text":"월드/화면 좌표를 분리","textPreview":"월드/화면 좌표를 분리","textChars":12,"textLines":1,"bbox":[124,332,454,42]}
+{"kind":"textbox","id":"sh/z65wj6d8","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[96,390,24,32]}
+{"kind":"textbox","id":"sh/k7excbut","slide":12,"text":"중복 규칙을 단일 함수로 통합","textPreview":"중복 규칙을 단일 함수로 통합","textChars":16,"textLines":1,"bbox":[124,390,454,42]}
+{"kind":"shape","id":"sh/l8nelgve","slide":12,"bbox":[640,190,536,286]}
+{"kind":"textbox","id":"sh/ahcf61wr","slide":12,"text":"보완할 점","textPreview":"보완할 점","textChars":5,"textLines":1,"bbox":[664,216,220,34]}
+{"kind":"textbox","id":"sh/bilwf6dc","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[664,274,24,32]}
+{"kind":"textbox","id":"sh/c3ux8bex","slide":12,"text":"자동 모드와 경로 탐색 추가 검증","textPreview":"자동 모드와 경로 탐색 추가 검증","textChars":18,"textLines":1,"bbox":[692,274,454,42]}
+{"kind":"textbox","id":"sh/x43ehwvi","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[664,332,24,32]}
+{"kind":"textbox","id":"sh/udwfilcv","slide":12,"text":"맵 조회 성능 개선","textPreview":"맵 조회 성능 개선","textChars":10,"textLines":1,"bbox":[692,332,454,42]}
+{"kind":"textbox","id":"sh/vepgrqdg","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[664,390,24,32]}
+{"kind":"textbox","id":"sh/rihcjit8","slide":12,"text":"실행 영상과 사용자 테스트 보강","textPreview":"실행 영상과 사용자 테스트 보강","textChars":17,"textLines":1,"bbox":[692,390,454,42]}
+{"kind":"textbox","id":"sh/qh8badcn","slide":12,"text":"자체 완성도 평가","textPreview":"자체 완성도 평가","textChars":9,"textLines":1,"bbox":[72,526,220,30]}
+{"kind":"textbox","id":"sh/dkzulsby","slide":12,"text":"____ / 10","textPreview":"____ / 10","textChars":9,"textLines":1,"bbox":[300,516,180,46]}
+{"kind":"textbox","id":"sh/sjqtcnud","slide":12,"text":"다음 목표","textPreview":"다음 목표","textChars":5,"textLines":1,"bbox":[650,526,130,30]}
+{"kind":"textbox","id":"sh/fmhcn2t4","slide":12,"text":"공간 인덱싱 도입 · 물리 규칙 테스트 자동화 · 시연 자료 보강","textPreview":"공간 인덱싱 도입 · 물리 규칙 테스트 자동화 · 시연 자료 보강","textChars":36,"textLines":1,"bbox":[790,516,418,58]}
+{"kind":"textbox","id":"sh/el8bexcj","slide":12,"text":"프로젝트를 통해 배운 점","textPreview":"프로젝트를 통해 배운 점","textChars":13,"textLines":1,"bbox":[72,606,250,28]}
+{"kind":"textbox","id":"sh/1ojupcba","slide":12,"text":"‘보이는 결과’ 뒤에는 업데이트 순서와 책임 분리가 필요하다.","textPreview":"‘보이는 결과’ 뒤에는 업데이트 순서와 책임 분리가 필요하다.","textChars":34,"textLines":1,"bbox":[330,598,820,42]}
+{"kind":"textbox","id":"sh/0nadg7up","slide":12,"text":"MRDRILLERGAME · PROJECT REPORT","textPreview":"MRDRILLERGAME · PROJECT REPORT","textChars":30,"textLines":1,"bbox":[72,680,700,20]}
+{"kind":"notes","id":"nt/bpulrm","slide":12,"text":""}

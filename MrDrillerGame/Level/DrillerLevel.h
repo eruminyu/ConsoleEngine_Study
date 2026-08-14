@@ -3,16 +3,21 @@
 //#include <Actor/Block.h>
 #include <memory>
 #include <vector>
-#include <algorithm>
 
 class Block;
 class Player;
-class UIActor;
 
 
 
 class DrillerLevel : public Craft::Level
 {
+	private:
+		enum class GameResult
+		{
+			Playing,
+			GameOver,
+			GameClear
+		};
 
 public:
 	virtual void OnInitialized() override;
@@ -21,18 +26,17 @@ public:
 
 	Craft::Vector2 WorldToScreen(const Craft::Vector2& worldPosition) const;
 	bool IsWorldPositionVisible(const Craft::Vector2& worldPosition) const;
-	bool IsPlaying() const { return !isGameOver && !isGameClear; }
-	bool IsGameClear() const { return isGameClear; }
+	bool IsPlaying() const { return gameResult == GameResult::Playing; }
+	bool IsGameClear() const { return gameResult == GameResult::GameClear; }
 	bool IsAutoMode() const { return isAutoMode; }
 	int GetDepth() const;
 	int GetScore() const { return score; }
 	float GetOxygen() const { return oxygen; }
-	int GetCameraOffsetY() const { return cameraOffsetY; }
 	void AddScore(int amount) { score += amount; }
 	void ConsumeOxygen(float amount);
 	void RestoreOxygen() { oxygen = 100.0f; }
-	
-	bool HasBlockAt(const Craft::Vector2& position) const;
+	void DrillBlockAt(const Craft::Vector2& position);
+
 	bool IsPlayerAt(const Craft::Vector2& position) const;
 
 	std::shared_ptr<Block> GetBlockAt(const Craft::Vector2& position) const;
@@ -44,23 +48,19 @@ private:
 	void CleanupBlocksAboveView();
 	void UpdateBlockGravity(float deltaTime);
 	void UpdateAutoMode(float deltaTime);
-	void DrillBlockAt(const Craft::Vector2& position);
+	void UpdateCameraOffset();
 	std::vector<Craft::Vector2> FindAutoPath() const;
 	int GetGuaranteedRouteX(int worldY) const;
 	bool IsGuaranteedRouteCell(const Craft::Vector2& position) const;
-	std::vector<std::shared_ptr<Block>> FindColorGroup(
-		const std::shared_ptr<Block>& startBlock) const;
 
 	std::shared_ptr<Player> player;
-	std::shared_ptr<UIActor> ui;
 	int cameraOffsetY = 0;
 	int score = 0;
 	float oxygen = 100.0f;
 	float oxygenTimer = 0.0f;
 	float blockFallTimer = 0.0f;
 	float autoActionTimer = 0.0f;
-	bool isGameOver = false;
-	bool isGameClear = false;
+	GameResult gameResult = GameResult::Playing;
 	bool isAutoMode = false;
 	int generatedThroughY = 6;
 	int routeLeftX = 1;

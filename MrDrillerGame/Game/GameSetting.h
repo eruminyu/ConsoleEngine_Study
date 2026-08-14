@@ -5,7 +5,7 @@ constexpr int cellWidth = 3;
 constexpr int cellHeight = 3;
 constexpr int gridWidth = 10;
 constexpr int visibleGridRows = 9;
-constexpr int targetDepth = 50;
+constexpr int targetDepth = 100;
 // 첫 블록 행(y=7) 바로 위에 착지한 위치(y=6)를 깊이 0m로 사용한다.
 constexpr int depthOriginY = 6;
 // 깊이 0m부터 목표 200m 좌표까지 모두 포함한다.
@@ -25,14 +25,8 @@ constexpr int screenHeight = 30;
 // 오른쪽 경계선
 constexpr int uiRightBorder = screenWidth - 1;
 
-// 플레이어 오른쪽 경계
-constexpr int playAreaRightBorder = playAreaWidth + 1;
-// 플레이어 왼쪽 경계
-constexpr int playAreaLeftBorder = 0;
 // 플레이어 위쪽 경계
 constexpr int playAreaUpBorder = 0;
-// 플레이어 아래쪽 경계
-constexpr int playAreaDownBorder = screenHeight - 1;
 
 constexpr int fieldLeft = 1;
 constexpr int fieldTop = 1;
