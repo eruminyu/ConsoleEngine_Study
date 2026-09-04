@@ -67,14 +67,6 @@
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
-    <PreBuildEvent>
-      <Command>xcopy *.h ..\Includes\ /e /y /i
-
-xcopy ..\Config\* $(OutDir)..\Config\ /e /y /i</Command>
-    </PreBuildEvent>
-    <PostBuildEvent>
-      <Command>xcopy $(OutDir)\*.lib ..\lib\ /e /y /i</Command>
-    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
@@ -94,14 +86,6 @@ xcopy ..\Config\* $(OutDir)..\Config\ /e /y /i</Command>
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
-    <PreBuildEvent>
-      <Command>xcopy *.h ..\Includes\ /e /y /i
-
-xcopy ..\Config\* $(OutDir)..\Config\ /e /y /i</Command>
-    </PreBuildEvent>
-    <PostBuildEvent>
-      <Command>xcopy $(OutDir)\*.lib ..\lib\ /e /y /i</Command>
-    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Actor\Actor.cpp" />

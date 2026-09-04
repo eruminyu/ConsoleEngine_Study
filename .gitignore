@@ -31,6 +31,11 @@
 *.out
 *.app
 
+# Linker and debug outputs
+*.exp
+*.ilk
+*.pdb
+
 # Visual Studio 캐시 및 임시 파일
 .vs/
 
@@ -40,7 +45,25 @@ Intermediate/
 [Ii]ncludes/
 [Ll]ib/
 
+# 이 브랜치와 무관한 학습/예제 프로젝트
+/Assets/
+/Game/
+/ShootingGame/
+/내용정리/
+
+# 포트폴리오에 포함하지 않는 개인 학습 자료
+/MrDrillerGame/*_학습정리.md
+/MrDrillerGame/*_코드_해설서.md
+/MrDrillerGame/*_프로젝트_결과보고서.pptx
+*.inspect.ndjson
+
+# GitHub Release에 별도 업로드할 패키지
+/Releases/
+
 # 기타 사용자 설정 파일
 *.user
 *.suo
-MrDrillerGame/2026-08-13_학습정리.md
+
+# OS generated files
+Thumbs.db
+.DS_Store

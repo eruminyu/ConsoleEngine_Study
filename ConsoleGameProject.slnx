@@ -2,16 +2,8 @@
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="CraftEngine/CraftEngine.vcxproj" Id="4153e88a-37fa-4c8e-9e14-2f4ba85b231e">
-    <BuildType Project="Debug" />
-  </Project>
-  <Project Path="Game/Game.vcxproj" Id="174e1bca-4655-445a-8026-0169c013d301">
-    <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
-  </Project>
+  <Project Path="CraftEngine/CraftEngine.vcxproj" Id="4153e88a-37fa-4c8e-9e14-2f4ba85b231e" />
   <Project Path="MrDrillerGame/MrDrillerGame.vcxproj" Id="0d78ee08-5f4c-4ad8-a802-06ff43f498f1">
-    <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
-  </Project>
-  <Project Path="ShootingGame/ShootingGame.vcxproj" Id="b2f9969c-9d54-44e2-b5e7-15d4d4bbce4f">
     <BuildDependency Project="CraftEngine/CraftEngine.vcxproj" />
   </Project>
 </Solution>

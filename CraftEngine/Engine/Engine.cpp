@@ -7,6 +7,7 @@
 #include <iostream>
 #include <Windows.h>
 #include <cassert>
+#include <filesystem>
 
 namespace Craft
 {
@@ -250,9 +251,20 @@ namespace Craft
 
 	void Engine::LoadEngineSetting()
 	{
+		// 실행 파일과 함께 배포된 Config 폴더에서 설정을 읽는다.
+		std::filesystem::path settingPath = L"Config/Setting.txt";
+		wchar_t executablePath[MAX_PATH] = {};
+		const DWORD pathLength = GetModuleFileNameW(
+			nullptr, executablePath, MAX_PATH);
+		if (pathLength > 0 && pathLength < MAX_PATH)
+		{
+			settingPath = std::filesystem::path(executablePath).parent_path()
+				/ L"Config" / L"Setting.txt";
+		}
+
 		// 파일 열기 (개행 문자 처리를 쉽게 텍스트 모드로 열기).
 		FILE* file = nullptr;
-		fopen_s(&file, "../Config/Setting.txt", "rt");
+		_wfopen_s(&file, settingPath.c_str(), L"rt");
 
 		// 예외처리.
 		if (!file)
